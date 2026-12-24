@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Stuck gas pedal Short</title>
+<meta name="claude:search" content="Plays a vertical 31 second car tips video about what to do when your gas pedal sticks and saves it to the viewer's device. A dark neon video download page with a large save button and copy buttons for the title and description.">
+<meta name="viewport" content="width=device-width">
+<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#19003f;color:#fff;font:17px/1.5 system-ui,sans-serif}main{max-width:460px;margin:auto;padding:16px}h1{font-size:32px;line-height:1.05;margin:8px 0 16px}video{width:100%;max-height:62vh;background:#000;border-radius:14px;display:block}button{width:100%;min-height:56px;margin-top:12px;border:0;border-radius:12px;font:700 18px system-ui;background:#ffe14d;color:#19003f}button.b{background:#4b1d86;color:#fff}button:disabled{opacity:.6}button:focus-visible{outline:3px solid #fff}p{margin:12px 0}</style></head><body><main>
+<h1>Stuck gas pedal Short</h1>
+<video src="short.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+<button id="save" disabled>Loading video…</button>
+<p id="msg" role="status">On iPhone, tap Save, then choose “Save Video” to put it in Photos.</p>
+<button class="b" id="t">Copy title</button><button class="b" id="d">Copy description</button>
+</main><script>{
+const $=i=>document.getElementById(i),say=s=>$('msg').textContent=s;
+const title="Your gas pedal is STUCK! Engine off? 😱 #shorts #cartips";
+const desc=`If your gas pedal sticks, press the brake hard with both feet, shift to neutral, steer somewhere safe, then turn the engine off once you've stopped. Only cut the engine while moving if neutral won't work. Never test this on the road, and get the car towed and checked before driving again.
+Would you shut the engine off? Comment yes or no!
+Subscribe for a new car secret daily!
+#shorts #cartips #cars #carsafety #drivingtips
+
+3D car: "Car Concept" by Eric Chadwick / Darmstadt Graphics Group (Khronos glTF Sample Assets), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (modified)`;
+const copy=(b,s)=>$(b).onclick=async()=>{try{await navigator.clipboard.writeText(s);say('Copied.')}catch{say(s)}};copy('t',title);copy('d',desc);
+(async()=>{try{
+ const [blob,dl]=await Promise.all([fetch('short.mp4').then(r=>{if(!r.ok)throw 0;return r.blob()}),window.claude?.use?claude.use('downloads'):null]);
+ if(!dl){$('save').textContent='Saving is not available here';say('Open this page in the Claude app or at claude.ai while signed in.');return}
+ $('save').disabled=false;$('save').textContent='Save video';
+ $('save').onclick=async()=>{try{await dl.save({filename:'stuck-gas-pedal.mp4',data:blob});say('Sent to your device. If it went to Files, open it there, tap Share, then Save Video.')}catch(e){say(e.code==='declined'?'Save cancelled. Tap Save to try again.':e.code==='host_unavailable'?'This app cannot save files. Open this page in your phone’s browser.':'Could not save ('+(e.code||'error')+'). Try this page in your phone’s browser.')}}
+}catch{$('save').textContent='Video did not load';say('Reload the page to try again.')}})()
+}</script></body></html>

@@ -1,0 +1,4 @@
+const {chromium}=require('playwright'),fs=require('fs');const [,,mode,a,b]=process.argv;(async()=>{const br=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await br.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('http://127.0.0.1:8123/v8/short.html');await p.waitForFunction('window.ok',null,{timeout:60000});
+const dir=mode=='s'?'sheet':'frames';fs.mkdirSync(dir,{recursive:true});const T0=Date.now();const list=mode=='s'?a.split(',').map(x=>Math.round(x*30)):Array.from({length:944},(_,i)=>i).filter(i=>i%b==a);
+for(const f of list){const o=dir+'/'+String(f).padStart(4,'0')+'.jpg';if(mode!='s'&&fs.existsSync(o))continue;fs.writeFileSync(o,Buffer.from(await p.evaluate(t=>{draw(t);return jpg()},f/30),'base64'))}
+console.log(list.length,'frames',(Date.now()-T0)/1000,'s');await br.close()})()

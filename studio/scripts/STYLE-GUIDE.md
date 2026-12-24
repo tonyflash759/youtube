@@ -1,0 +1,92 @@
+# Playbook v2 (deep dive, December 2026)
+This section wins if it disagrees with anything below.
+
+## The one number to move
+"Stayed to watch". The channel was at 45.3% over the last 28 days. The steering wheel Short held 86.2% average viewed, so the videos hold people once they stop. The opening is the weak spot.
+Step goals: 55%, then 60%, then 70%+. (A 2023 study of 5,400 Shorts by Paddy Galloway linked 70-90% with the best results. It is not a YouTube rule.)
+
+## Score every idea before making it (need 8 of 10)
+2 points each:
+1. **Danger or surprise anyone can picture** in one second, sound off.
+2. **Nearly every driver** could face it, not just car fans.
+3. **A clear answer** most people get wrong or don't know.
+4. **It can be shown happening**, not just explained.
+5. **Checked** against an official source.
+
+## Build
+- **Frame 0:** already mid-action. One subject, one threat, 2-4 huge words.
+- **0-2 s:** say the problem. No setup.
+- **2-5 s:** raise the stakes, or show the wrong move failing.
+- **Middle:** one step per shot, each shot changes something. Join steps with "but" and "so", not "and then".
+- **Payoff:** best visual lands during the subscribe line. The last frame should cut cleanly back to the first.
+- **Length:** as long as the story needs. Two emergency hits run 61 s and 94 s. Test 30-40 s next against our usual 15-20 s.
+- **Tell it as a scene** ("Your brakes just failed") instead of a lesson ("How to handle brake failure").
+
+## What two emergency hits do (watched through vidIQ, Dec 24 2026)
+Its AI describes the video, so small details can be off.
+- **Brake failure, 4.3M views, 61 s:** opens on a crash, then a foot stamping a dead pedal. Acts out two bad ideas with a red X BEFORE the right answer. 12 shots.
+- **Followed at night, 2.8M views, 94 s:** "the worst thing you can do is lead it home". Shows the wrong choice going badly, rewinds, then replays it the right way. About 30 shots, new question every few seconds ("But where do you go instead?"). Last line runs back into the first. Never asks for a subscribe.
+- **Copy the shape, not the video:** danger, wrong move fails, rewind, right move, new "but what if", loop.
+- Never copy their crash clips. Make our own.
+
+## What our own channel shows (Nov 1 to Dec 24)
+- 11 of 13 Shorts with WRONG in the title reached 786+ views. Only 1 of the other 9 did (parking on a hill). Mistakes work here.
+- Keep the mistake, change the wording. The same title shape every time can look templated.
+- Steering wheel and jump-start each appear twice with the same title. Don't re-upload.
+- Tires, oil and gas pump Shorts did worst (9 to 124 views).
+
+## Results log
+- **Too close to steering wheel** (posted about Dec 22, checked Dec 24, 185 engaged views, small sample): stayed to watch 23.7% (channel 45.3%), average viewed 65.8% (0:10 of 0:16). Retention held near 100% for 4 s, then fell from about 102% to 82% in under a second, right as "Do you sit this close? Comment yes or no!" began over a nearly still shot. Ended near 34%.
+  - Likely lessons: open on a road danger, not a dummy in a lab; keep something moving during the comment question; change the setting and camera, not just the background color.
+
+## Topics, from 3,120 Shorts on 70 car channels
+Share that reached 4x their channel's normal views (average 10.6%):
+- Emergencies 16.7%, mechanic stories and humor 14.8%, parking 13.1%, merging and lanes 12.8%, road signs and markings 11.9%, hidden features 10.5%, mistakes 9.0%.
+- Clutch/manual 19.0% and "how it works" 20.6% look higher, but nearly half of those videos come from one channel each.
+- These are patterns, not proof. Emergencies hits came from 6 channels.
+
+## Looks, from 64 covers (32 breakouts next to 32 weak Shorts from the same channels)
+- Breakouts and weak videos from one channel look almost the same. Topic seems to matter more than polish.
+- A 2.8M-view emergency Short is a plain flat cartoon. Fancy 3D is optional, clear is not.
+- Many breakouts use the driver's own view: hands, wheel, pedals, mirror, road. Use it more.
+- Simple top-down road diagrams with a red X also broke out. Good for merging and parking.
+- Covers are not always the first frame, and I judged these by eye.
+
+## Don't waste time on
+- Hashtags, emoji, title length, ALL CAPS: almost no difference in the same data. Keep titles clear and use 2-3 tags.
+- Perfect posting time or a set number of posts. YouTube says there is no minimum.
+- "A re-hook gives 2.4x views": tested on that study's own data. It disappears when each creator is compared with their own videos.
+
+## Test one thing at a time
+Make 3 emergency Shorts in a row, then compare "stayed to watch" with 3 of another type. Same voice, same length. Keep the winner.
+
+## Protect monetization
+YouTube's July 2026 update targets videos that look templated or repetitive. Change the setting, camera, story shape and joke each time.
+
+---
+
+# Nothing But Cars: how we make Shorts
+
+Based on the channel's own rules plus the "How I Monetized This YouTube Channel in 7 Days" video (mr miro).
+
+## Every Short
+1. **Problem on screen at frame 0.** Show the danger, surprise or mistake happening, not just text or a parked car.
+2. **Hook** of 10 words or fewer, a mistake or a question, spoken in the first 2 seconds.
+3. **Something new every 2-3 seconds:** a new angle, action, joke or reveal.
+4. **A human fingerprint:** at least one joke, opinion or true story. Stories must really be the owner's. Never invent one.
+5. **A new look each time.** Change the setting, colors and visuals so videos don't look mass-produced.
+6. **Real value:** one thing the viewer can use today, checked against owner's manuals or safety agencies.
+7. Early either/or comment question, then "Subscribe for a new car secret daily!"
+8. Stay in the car lane. Quality over quantity.
+
+## After posting
+- Look at "stayed to watch" first. Low means the first second needs work.
+- Then "average percentage viewed". Low means the script needs work.
+- Change one thing at a time. Don't delete and re-upload.
+
+## Before applying for monetization
+- Check channel theme, most viewed, newest and most watched videos, titles, thumbnails, descriptions and the About section.
+- Keep scripts, contact sheets and fact checks as proof of the process, in case of an appeal.
+
+## Used topics
+Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal.
