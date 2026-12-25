@@ -25,3 +25,6 @@ How Claude makes one Short. Read `scripts/STYLE-GUIDE.md` first: it holds the pl
 7. Save the script, video and thumbnail here, and add the topic to the used list.
 
 3D car: "Car Concept" by Eric Chadwick / Darmstadt Graphics Group (Khronos glTF Sample Assets), CC BY 4.0 (modified). Keep this credit in every description.
+
+## Faster way (use this from now on)
+`engine/lib.js` holds the car (hood and left door open, any paint color), truck, driver's seat view, duck, hands, captions, titles, rewind and post effects. Serve it at `/lib.js`. A Short is then one small `short.html` that imports it. Copy `engine/stories/hood` or `engine/stories/train` as the starting point and change the world, colors, cameras and story. `sheet.sh vN "times times times times" 8x4` makes a contact sheet. `fin.sh NAME PAGE_FOLDER`, run inside the story folder, makes the final video.
