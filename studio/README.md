@@ -28,3 +28,9 @@ How Claude makes one Short. Read `scripts/STYLE-GUIDE.md` first: it holds the pl
 
 ## Faster way (use this from now on)
 `engine/lib.js` holds the car (hood and left door open, any paint color), truck, driver's seat view, duck, hands, captions, titles, rewind and post effects. Serve it at `/lib.js`. A Short is then one small `short.html` that imports it. Copy `engine/stories/hood` or `engine/stories/train` as the starting point and change the world, colors, cameras and story. `sheet.sh vN "times times times times" 8x4` makes a contact sheet. `fin.sh NAME PAGE_FOLDER`, run inside the story folder, makes the final video.
+
+## Scheduling on YouTube through vidIQ
+
+- `vidiq_social_post_draft_get` always shows a blank `scheduledFor`, even right after a good save. It cannot confirm the time.
+- To confirm it, send `vidiq_social_post_draft_update` with the full settings (title, privacy, publishAt, category, tags, altered content answer) and check `scheduledFor` in that reply. Then publish that exact revision.
+- Send one Short first and check that it is private on YouTube before sending the next.
