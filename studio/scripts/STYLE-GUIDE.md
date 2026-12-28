@@ -38,6 +38,9 @@ Its AI describes the video, so small details can be off.
 ## Results log
 - **Too close to steering wheel** (posted about Dec 22, checked Dec 24, 185 engaged views, small sample): stayed to watch 23.7% (channel 45.3%), average viewed 65.8% (0:10 of 0:16). Retention held near 100% for 4 s, then fell from about 102% to 82% in under a second, right as "Do you sit this close? Comment yes or no!" began over a nearly still shot. Ended near 34%.
   - Likely lessons: open on a road danger, not a dummy in a lab; keep something moving during the comment question; change the setting and camera, not just the background color.
+- **Stuck gas pedal** (checked Dec 27, about 4 days after posting): 2.6K views (1.4K more than usual), +1 subscriber, average viewed 130.1% (0:41 of 0:31), so many people replayed it. Views grew for about 2 days, then went flat. Stayed to watch: not known yet.
+  - Two dips: about 4.4-5.6 s, the silent gap right after "Comment yes or no!", and about 29.5 s, when the "Subscribe" line starts.
+  - Likely lessons (one video, not proof): keep the emergency + yes/no + rewind format; leave under half a second of silence after the comment question; keep the ending line short with a gag on screen.
 
 ## Topics, from 3,120 Shorts on 70 car channels
 Share that reached 4x their channel's normal views (average 10.6%):
