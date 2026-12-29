@@ -90,3 +90,5 @@ Based on the channel's own rules plus the "How I Monetized This YouTube Channel 
 
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away).
+
+**Next topic:** tornado while driving. The engine fire Short teases it on screen ("Is that a tornado?").
