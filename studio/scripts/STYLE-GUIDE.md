@@ -88,6 +88,14 @@ Based on the channel's own rules plus the "How I Monetized This YouTube Channel 
 - Check channel theme, most viewed, newest and most watched videos, titles, thumbnails, descriptions and the About section.
 - Keep scripts, contact sheets and fact checks as proof of the process, in case of an appeal.
 
+## Lessons from the gas pedal Short (checked Dec 28, 2026)
+- Best Short so far: 70.9% stayed to watch, against 45.8% for all Shorts over 28 days. Average watch was about 130% of its length. Keep the emergency + yes/no + rewind format.
+- About half of its watch time was on TVs: keep on-screen words big, short and high contrast, and never put key details in small text.
+- Teens 13 to 17 were the largest age group (44%): choose emergencies a new driver can picture, and explain them in plain words.
+- The two dips are at about 4 to 5 seconds (the comment question) and the last 1 to 2 seconds (the Subscribe line). Keep the danger moving during the question, and keep the Subscribe ending quick with the next emergency on screen.
+- 93% of views came from the Shorts feed, so the first frame matters most. Search gave about 6%, so say the problem in plain words in the title.
+- Only 1 new subscriber from 2.6K views: this is the weak spot. Make the on-screen tease clearly promise the next Short.
+
 **Next topic:** tornado while driving. The engine fire Short teases it on screen ("Is that a tornado?").
 
 ## Used topics
