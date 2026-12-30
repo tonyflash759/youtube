@@ -117,6 +117,11 @@ Looked at 24 breakout titles and studied two closely. Both are animated like our
 - **Escape topics are strong:** locked in a car (11.5M and 12.9M), flat tire at night (15.2M), sinking car (1.2M and 1.4M).
 - **Subscribers:** neither one asks out loud. Likely reason people follow: every video on the channel is the same kind of danger. This is a guess, since other channels' subscriber numbers per video are private.
 
+## Installed skills (Dec 29, 2026)
+- **short-form-video** (iart-ai/tiktok-video-skills, MIT): read it before writing each script. If it is missing, copy `skills/short-form-video/SKILL.md` and `references/retention-pacing.md` from that GitHub repo into `~/.claude/skills/short-form-video/`. **find-skills** is from vercel-labs/skills.
+- The owner's rules win over the skill: the last spoken line stays "Subscribe for a new car secret daily!", so no sentence loop, and facts still need official sources. Its Remotion code is not used, because we have our own engine. Its numbers have no sources, so treat them as rough tips.
+- Take from it: one idea per video, open a question in the first 3 seconds and answer it last, uneven cuts every 2 to 4 seconds, strongest picture first, last frame that looks like the first, and headlines at least 120 px from the top.
+
 **Next topic:** headlights go out while driving at night. The hydroplaning Short teases it on screen ("Lights out!").
 
 **Effects comparison, both go public Jan 2, 2027:** tornado (8 am, with HyperFrames) and hydroplaning (7 pm, the usual way). The posting times differ too, so read the result with care.
