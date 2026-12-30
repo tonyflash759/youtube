@@ -107,7 +107,9 @@ Based on the channel's own rules plus the "How I Monetized This YouTube Channel 
 - Captions now sit at y 1300 in the shared engine (they were at 1490), so app buttons and the title are less likely to cover them. The strict ad safe area is y 288 to 1248 and x 48 to 888.
 - Keep the main action above about y 1200, and put the on-screen tease at about y 1120 or higher so it does not sit on the captions.
 
-**Next topic:** tornado while driving. The engine fire Short teases it on screen ("Is that a tornado?").
+**Next topic:** headlights go out while driving at night. The hydroplaning Short teases it on screen ("Lights out!").
+
+**Effects comparison, both go public Jan 2, 2027:** tornado (8 am, with HyperFrames) and hydroplaning (7 pm, the usual way). The posting times differ too, so read the result with care.
 
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread).
