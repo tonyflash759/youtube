@@ -150,10 +150,12 @@ YouTube allows AI-made videos to earn, but not videos that look built from one t
 - Title wording: rotate question, warning, number, and "why" titles. Not always "... Do you ...?".
 - Place, weather, time of day, camera style, color mood and music.
 - Every script takes a clear side ("I'd never do this") that the facts support. Never invent personal experience.
-Unchanged unless the owner says so: Blake's voice, the old car, the exact ending line.
+Unchanged unless the owner says so: the voices below, the old car, the exact ending line.
 
 ## Voice (owner's decision, Dec 30, 2026)
-- Keep using an AI voice for every Short, including the headlights one. Do not use the owner's own recording. Blake stays the voice until the owner picks a new one.
+- Keep using an AI voice for every Short, including the headlights one. Do not use the owner's own recording.
+- **The owner picked two new voices to replace Blake: Alex and Edward.** Use one each night in each Short: Alex in the first, Edward in the second, then swap the order the next night so posting time doesn't favor one. The headlights Short uses Alex. Write the voice in the results log for each Short, and after about 6 Shorts each compare stay-to-watch and tell the owner.
+- Speko `audio_synthesize`: voice `Alex` or `Edward`, model `inworld-tts-2`, constraints {allowedProviders:{tts:['inworld']}}. About $0.022 per 1,000 characters. Every render sounds a little different, so make it once and keep the file. They speak about 25% slower than Blake: keep scripts tight and trim long pauses.
 - Headlights go out at night script (checked facts; keep the exact usual ending line): Your headlights just died! Do you slam the brakes? / Don't. / The driver behind you may not have time to stop. / So, high beams or hazards first? / Hit your hazards. / Now people can see you. / But you still can't see the road. / So here's the secret. / Flip your headlights off and on, then try your high beams. / One of them might still work. / Then slow down gently, and pull off somewhere safe. / I'd never drive home like that. / Subscribe for a new car secret daily!
 - `studio/engine/voice/check-words.py` checks any voice file's words offline (sherpa-onnx with the parakeet model from its GitHub releases).
 
