@@ -107,6 +107,16 @@ Based on the channel's own rules plus the "How I Monetized This YouTube Channel 
 - Captions now sit at y 1300 in the shared engine (they were at 1490), so app buttons and the title are less likely to cover them. The strict ad safe area is y 288 to 1248 and x 48 to 888.
 - Keep the main action above about y 1200, and put the on-screen tease at about y 1120 or higher so it does not sit on the captions.
 
+## What popular car-danger Shorts do (checked Dec 29, 2026, through vidIQ)
+Looked at 24 breakout titles and studied two closely. Both are animated like ours and come from small channels (about 43K and 52K subscribers). vidIQ's AI describes the picture, so small details can be off. Copy the shape, never the script, pictures or wording.
+- **"If You See This Flash While Driving, Don't Drive Away": 13.8M views, 88 s.** Danger at frame 0, and the first line tells you NOT to do the obvious thing. New shot every 1.5 to 3 s. No request to subscribe. The end cuts back to the first shot.
+- **"Never Get Out Of Your Car In A Wildfire": 2.3M views, 70 s.** First line promises a surprise ("already right in front of you, and you'd never think to use it") and a second secret that is only answered at the end. Four wrong moves, each answered with a hard "No" or "Wrong". Last words "And remember," run straight back into the first line.
+- **Hook patterns to use:** "If [danger] happens, don't [obvious move]", and "the thing that saves you is already in your car". Only when it is true.
+- **Hold a secret:** promise one odd fact at the start, answer it near the end.
+- **More than one wrong move:** two or three quick "No" moments, not just one.
+- **Escape topics are strong:** locked in a car (11.5M and 12.9M), flat tire at night (15.2M), sinking car (1.2M and 1.4M).
+- **Subscribers:** neither one asks out loud. Likely reason people follow: every video on the channel is the same kind of danger. This is a guess, since other channels' subscriber numbers per video are private.
+
 **Next topic:** headlights go out while driving at night. The hydroplaning Short teases it on screen ("Lights out!").
 
 **Effects comparison, both go public Jan 2, 2027:** tornado (8 am, with HyperFrames) and hydroplaning (7 pm, the usual way). The posting times differ too, so read the result with care.
