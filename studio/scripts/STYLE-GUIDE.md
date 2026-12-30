@@ -157,5 +157,15 @@ Unchanged unless the owner says so: Blake's voice, the old car, the exact ending
 - Headlights go out at night script (checked facts; keep the exact usual ending line): Your headlights just died! Do you slam the brakes? / Don't. / The driver behind you may not have time to stop. / So, high beams or hazards first? / Hit your hazards. / Now people can see you. / But you still can't see the road. / So here's the secret. / Flip your headlights off and on, then try your high beams. / One of them might still work. / Then slow down gently, and pull off somewhere safe. / I'd never drive home like that. / Subscribe for a new car secret daily!
 - `studio/engine/voice/check-words.py` checks any voice file's words offline (sherpa-onnx with the parakeet model from its GitHub releases).
 
+## Hook types to rotate (ideas from coreyhaines31/marketingskills, MIT; read Dec 30, 2026, not installed)
+Still 10 words or fewer, a mistake or a question, and always true. Don't use the same type twice in a row.
+- Warning: "Stop doing this when your brakes fail."
+- Which one: "High beams or hazards first?" Both must be real choices, and the video must pick one.
+- Common advice is wrong: "Pumping the brakes is wrong in most cars." Only when a strong source says so.
+- Hidden reason: "Your tires look fine. They're not."
+- Most people get it wrong: only with a source, or say "a lot of people".
+- Doubt: "Think you can stop in time?"
+Also: make the best moment big and the last line strong, leave one question open until near the end, and frame it as what they could lose. Skip hooks that claim personal experience ("I tried this for 30 days").
+
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread).
