@@ -152,11 +152,10 @@ YouTube allows AI-made videos to earn, but not videos that look built from one t
 - Every script takes a clear side ("I'd never do this") that the facts support. Never invent personal experience.
 Unchanged unless the owner says so: Blake's voice, the old car, the exact ending line.
 
-## Owner's own voice: first Short (headlights go out at night, made the night of Dec 30, 2026)
-- Use `Audio/headlights-out-owner-voice.wav` (local only, already cut, cleaned and checked) instead of Blake. Do not make a Blake voice for it. Never put the raw recording in this public repo or on any outside service, and never clone the voice unless the owner asks.
-- Exact words: Your headlights just died! Do you slam the brakes? / Don't. / The driver behind you may not have time to stop. / So, high beams or hazards first? / Hit your hazards. / Now people can actually see you. / But you still can't see the road. / So here's the secret. / Flip your headlights on and off, and then try your high beams. / One of them might still work. / And then slow down and pull off somewhere safe. / I'd never drive home like that. / Subscribe for more daily car secrets.
-- The ending is the owner's own wording for this Short, so the captions must match it.
-- Tools: `studio/engine/voice/` (cutting, and an offline word check with sherpa-onnx and the parakeet model from its GitHub releases).
+## Voice (owner's decision, Dec 30, 2026)
+- Keep using an AI voice for every Short, including the headlights one. Do not use the owner's own recording. Blake stays the voice until the owner picks a new one.
+- Headlights go out at night script (checked facts; keep the exact usual ending line): Your headlights just died! Do you slam the brakes? / Don't. / The driver behind you may not have time to stop. / So, high beams or hazards first? / Hit your hazards. / Now people can see you. / But you still can't see the road. / So here's the secret. / Flip your headlights off and on, then try your high beams. / One of them might still work. / Then slow down gently, and pull off somewhere safe. / I'd never drive home like that. / Subscribe for a new car secret daily!
+- `studio/engine/voice/check-words.py` checks any voice file's words offline (sherpa-onnx with the parakeet model from its GitHub releases).
 
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread).
