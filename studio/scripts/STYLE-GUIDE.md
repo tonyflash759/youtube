@@ -132,5 +132,16 @@ Looked at 24 breakout titles and studied two closely. Both are animated like our
 
 **Car choice (user, Dec 30, 2026):** keep using the old car (Car Concept model, with its credit line) in every Short. Do not use the Blender own-car or a Blender opening unless the user asks.
 
+## Script format to use (from a reel the owner sent, @kallawaymarketing, Dec 30, 2026)
+Hook -> lock-in zone (the 2-3 short sentences right after the hook) -> body 1 -> rehook 1 -> body 2 -> rehook 2 -> (optional) body 3 -> (optional) closing -> call to action.
+Fitted to our 15-20 second Shorts, one short line each:
+1. Hook: the mistake or question.
+2. Lock-in: why it matters right now + promise the secret + the either/or question.
+3. Body 1: the first wrong move and what happens.
+4. Rehook: a line that reopens curiosity ("But that's not the worst part").
+5. Body 2: the right move (the promised secret).
+6. Exact ending: "Subscribe for a new car secret daily!"
+Use one rehook, two only if the Short stays under 20 seconds. Rehooks must be true. Skip the reel's "comment a word to get a doc" ask.
+
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread).
