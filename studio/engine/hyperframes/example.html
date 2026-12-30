@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Anton Local";src:url("assets/fonts/anton.woff2") format("woff2")}
+@font-face{font-family:"Mont Local";src:url("assets/fonts/mont.woff2") format("woff2");font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+#stage{position:absolute;inset:0;z-index:1}.pan{position:absolute;inset:0;overflow:hidden}.pan video{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+#pa{z-index:1}#pb{z-index:2}#pc{z-index:3}
+.head{position:absolute;left:0;width:1080px;text-align:center;z-index:20;font-family:"Anton Local";line-height:1.05;white-space:nowrap}
+.hw i{display:inline-block;font-style:normal;padding:0 .012em;-webkit-text-stroke:.16em #08040f;paint-order:stroke fill;color:#fff}
+.gold i{color:#ffe14d}.ice i{color:#5ad8ff}.fire i{color:#ff9a1a}
+.hw{filter:drop-shadow(0 0 26px rgba(255,60,0,.75))}.ice{filter:drop-shadow(0 0 26px rgba(20,110,255,.85))}
+#pills{position:absolute;top:370px;left:0;width:1080px;z-index:21;display:flex;justify-content:center;gap:110px}
+.pill{width:350px;height:170px;border-radius:50px;border:7px solid #fff;font:112px/150px "Anton Local";color:#fff;text-align:center}
+#yes{background:#ff2d4a}#no{background:#12c25a}
+#caps{position:absolute;left:0;top:1330px;width:1080px;height:200px;z-index:22}
+.cg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:36px;opacity:0;font:900 98px/1 "Mont Local";white-space:nowrap}
+.w{display:inline-block;color:#fff;-webkit-text-stroke:17px #08040f;paint-order:stroke fill}
+.p{position:absolute;border-radius:50%;opacity:0;z-index:19}
+#flash{position:absolute;inset:0;background:#fff3c0;opacity:0;z-index:15}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="whip" x="-20%" y="0" width="140%" height="100%"><feGaussianBlur id="wb" stdDeviation="0 0"/></filter></svg>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.9" data-fps="30" data-width="1080" data-height="1920">
+<div id="stage">
+<div class="pan" id="pa" data-layout-allow-overflow><video id="va" class="clip" src="assets/a.mp4" data-start="0" data-duration="1.4333" data-track-index="0" muted playsinline></video></div>
+<div class="pan" id="pb" data-layout-allow-overflow><video id="vb" class="clip" src="assets/b.mp4" data-start="1.1667" data-duration="2.2333" data-track-index="1" muted playsinline></video></div>
+<div class="pan" id="pc" data-layout-allow-overflow><video id="vc" class="clip" src="assets/c.mp4" data-start="3.1333" data-duration="2.7667" data-track-index="2" muted playsinline></video></div>
+</div>
+<div id="flash"></div><div id="dots"></div>
+<div id="h1" class="clip head" data-start="0" data-duration="1.3" data-track-index="10" style="top:120px;font-size:185px"><div class="hw white"><i>S</i><i>M</i><i>O</i><i>K</i><i>E</i>&nbsp;<i>F</i><i>R</i><i>O</i><i>M</i></div></div>
+<div id="h2" class="clip head" data-start="0" data-duration="1.3" data-track-index="11" style="top:310px;font-size:205px"><div class="hw fire"><i>Y</i><i>O</i><i>U</i><i>R</i>&nbsp;<i>H</i><i>O</i><i>O</i><i>D</i><i>!</i></div></div>
+<div id="h3" class="clip head" data-start="1.32" data-duration="1.9" data-track-index="12" style="top:140px;font-size:185px"><div class="hw gold"><i>P</i><i>O</i><i>P</i>&nbsp;<i>I</i><i>T</i>&nbsp;<i>O</i><i>P</i><i>E</i><i>N</i><i>?</i></div></div>
+<div id="h4" class="clip head" data-start="3.3" data-duration="0.9" data-track-index="13" style="top:170px;font-size:165px"><div class="hw white"><i>Y</i><i>O</i><i>U</i>&nbsp;<i>S</i><i>A</i><i>I</i><i>D</i>&nbsp;<i>Y</i><i>E</i><i>S</i><i>?</i></div></div>
+<div id="h5" class="clip head" data-start="4.22" data-duration="1.1" data-track-index="14" style="top:120px;font-size:205px"><div class="hw ice"><i>F</i><i>R</i><i>E</i><i>S</i><i>H</i>&nbsp;<i>A</i><i>I</i><i>R</i></div></div>
+<div id="h6" class="clip head" data-start="4.76" data-duration="0.56" data-track-index="15" style="top:330px;font-size:155px"><div class="hw fire"><i>F</i><i>E</i><i>E</i><i>D</i><i>S</i>&nbsp;<i>T</i><i>H</i><i>E</i>&nbsp;<i>F</i><i>I</i><i>R</i><i>E</i></div></div>
+<div id="h7" class="clip head" data-start="5.34" data-duration="0.56" data-track-index="16" style="top:115px;font-size:265px"><div class="hw fire"><i>W</i><i>H</i><i>O</i><i>O</i><i>S</i><i>H</i><i>!</i></div></div>
+<div id="pills" class="clip" data-start="2.6" data-duration="0.62" data-track-index="20"><div class="pill" id="yes">YES</div><div class="pill" id="no">NO</div></div>
+<div id="caps" class="clip" data-start="0" data-duration="5.9" data-track-index="21" data-track-kind="captions">
+<div class="cg" id="g0" data-s="0.01" data-e="0.67"><span class="w" id="w0">SMOKE</span><span class="w" id="w1">IS</span><span class="w" id="w2">POURING</span></div>
+<div class="cg" id="g1" data-s="0.68" data-e="1.34"><span class="w" id="w3">OUT</span><span class="w" id="w4">OF</span><span class="w" id="w5">YOUR</span><span class="w" id="w6">HOOD!</span></div>
+<div class="cg" id="g2" data-s="1.35" data-e="1.70"><span class="w" id="w7">DO</span><span class="w" id="w8">YOU</span><span class="w" id="w9">POP</span></div>
+<div class="cg" id="g3" data-s="1.71" data-e="2.38"><span class="w" id="w10">IT</span><span class="w" id="w11">OPEN?</span></div>
+<div class="cg" id="g4" data-s="2.39" data-e="2.94"><span class="w" id="w12">COMMENT</span><span class="w" id="w13">YES</span><span class="w" id="w14">OR</span></div>
+<div class="cg" id="g5" data-s="2.95" data-e="3.30"><span class="w" id="w15">NO!</span></div>
+<div class="cg" id="g6" data-s="3.31" data-e="4.20"><span class="w" id="w16">YOU</span><span class="w" id="w17">SAID</span><span class="w" id="w18">YES?</span></div>
+<div class="cg" id="g7" data-s="4.26" data-e="4.81"><span class="w" id="w19">FRESH</span><span class="w" id="w20">AIR</span><span class="w" id="w21">CAN</span></div>
+<div class="cg" id="g8" data-s="4.82" data-e="5.35"><span class="w" id="w22">FEED</span><span class="w" id="w23">THE</span><span class="w" id="w24">FIRE</span></div>
+<div class="cg" id="g9" data-s="5.36" data-e="6.00"><span class="w" id="w25">WHOOSH!</span></div>
+</div>
+<audio id="mix" src="assets/mix.wav" data-start="0" data-duration="5.9" data-track-index="30" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true}),W=[["Smoke", 0.01, 0.28], ["is", 0.29, 0.37], ["pouring", 0.38, 0.67], ["out", 0.68, 0.79], ["of", 0.8, 0.86], ["your", 0.87, 0.97], ["hood!", 0.98, 1.34], ["Do", 1.35, 1.41], ["you", 1.42, 1.48], ["pop", 1.49, 1.7], ["it", 1.71, 1.77], ["open?", 1.78, 2.1], ["Comment", 2.39, 2.71], ["yes", 2.72, 2.88], ["or", 2.89, 2.94], ["no!", 2.95, 3.3], ["You", 3.31, 3.38], ["said", 3.39, 3.56], ["yes?", 3.57, 3.9], ["Fresh", 4.26, 4.52], ["air", 4.53, 4.68], ["can", 4.69, 4.81], ["feed", 4.82, 4.97], ["the", 4.98, 5.03], ["fire.", 5.04, 5.35], ["Whoosh!", 5.36, 5.85]];
+const rnd=s=>{let a=s*7919+13;return()=>{a=(a+0x6d2b79f5)|0;let t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}};
+// whip pan between scenes, sideways blur only while moving
+const whip=(o,i,s,dir)=>{const d=.2667;tl.set("#stage",{filter:"url(#whip)"},s);
+ tl.fromTo("#wb",{attr:{stdDeviation:"0 0"}},{attr:{stdDeviation:"95 0"},duration:d/2,ease:"power2.in",immediateRender:false},s);tl.to("#wb",{attr:{stdDeviation:"0 0"},duration:d/2,ease:"power2.out"},s+d/2);tl.set("#stage",{filter:"none"},s+d+.01);
+ tl.fromTo(o,{x:0},{x:-1080*dir,duration:d,ease:"power3.inOut",immediateRender:false},s);tl.fromTo(i,{x:1080*dir},{x:0,duration:d,ease:"power3.inOut",immediateRender:false},s)};
+whip("#pa","#pb",1.1667,1);whip("#pb","#pc",3.1333,-1);
+// headlines: letters slam in
+const slam=(id,s,from)=>tl.fromTo(id+" i",from,{y:0,x:0,scale:1,rotation:0,opacity:1,duration:.22,ease:"back.out(2.2)",stagger:.018},s);
+tl.fromTo("#h1 .hw",{scale:.97},{scale:1,duration:.3,ease:"power3.out"},0);tl.fromTo("#h2 .hw",{scale:.96},{scale:1,duration:.4,ease:"back.out(2)"},0);
+slam("#h3",1.32,{y:-160,rotation:-14,opacity:0});slam("#h4",3.3,{scale:0,opacity:0});slam("#h5",4.22,{x:-220,opacity:0});slam("#h6",4.76,{y:130,scale:.4,opacity:0});slam("#h7",5.34,{scale:2.6,opacity:0});
+for(const [h,a,b] of [["#h2",.1,1.2],["#h6",4.95,5.28],["#h7",5.6,5.95]])for(let t=a,k=0;t<b;t+=.1,k++)tl.to(h+" i",{color:n=>["#ffe14d","#ff9a1a","#ff5a10"][(n+k)%3],duration:.09,ease:"none"},t);
+tl.fromTo("#yes",{scale:0},{scale:1,duration:.22,ease:"back.out(2)"},2.66);tl.fromTo("#no",{scale:0},{scale:1,duration:.22,ease:"back.out(2)"},2.88);
+// captions: spoken word pops yellow
+document.querySelectorAll(".cg").forEach(g=>{const s=Math.max(0,+g.dataset.s-.03),e=+g.dataset.e;const f=Math.min(1,960/g.scrollWidth,960/[...g.children].reduce((a,c)=>a+c.offsetWidth+36,0));tl.fromTo(g,{opacity:s?0:1,scale:.82*f},{opacity:1,scale:f,duration:.1,ease:"back.out(2)"},s);tl.set(g,{opacity:0},e)});
+W.forEach((w,i)=>{tl.to("#w"+i,{color:"#ffe14d",scale:1.12,y:-8,duration:.07},Math.max(0,w[1]-.03));tl.to("#w"+i,{color:"#fff",scale:1,y:0,duration:.1},w[2])});
+// spark bursts on the big words
+const dots=document.getElementById("dots"),burst=(x,y,s,n,R,seed)=>{const r=rnd(seed);for(let k=0;k<n;k++){const e=document.createElement("div"),z=9+r()*20,a=k/n*6.283+r()*.6,d=R*(.45+r()*.75);e.className="p";e.style.cssText=`left:${x}px;top:${y}px;width:${z}px;height:${z}px;background:${["#ffe14d","#ff9a1a","#ff3c10","#fff"][k%4]}`;dots.appendChild(e);tl.fromTo(e,{x:0,y:0,opacity:1,scale:1},{x:Math.cos(a)*d,y:Math.sin(a)*d+90,scale:.2,duration:.6,ease:"power3.out",immediateRender:false},s);tl.to(e,{opacity:0,duration:.2},s+.4)}};
+burst(540,1430,.98,26,430,1);burst(540,240,1.42,24,560,2);burst(540,410,4.9,26,560,3);burst(480,900,5.34,54,900,4);
+// hit: flash and shake
+tl.fromTo("#flash",{opacity:.75},{opacity:0,duration:.22,immediateRender:false},5.34);
+const r=rnd(9);for(let k=0;k<16;k++){const q=44*Math.exp(-k*.2);tl.set("#stage",{x:(r()-.5)*q*2,y:(r()-.5)*q*2,scale:1.05},5.34+k/30)}
+window.__timelines["main"]=tl;
+</script></body></html>

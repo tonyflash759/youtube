@@ -96,6 +96,17 @@ Based on the channel's own rules plus the "How I Monetized This YouTube Channel 
 - 93% of views came from the Shorts feed, so the first frame matters most. Search gave about 6%, so say the problem in plain words in the title.
 - Only 1 new subscriber from 2.6K views: this is the weak spot. Make the on-screen tease clearly promise the next Short.
 
+## HyperFrames effects test (from Dec 29, 2026)
+- HyperFrames is a free, open source tool (Apache 2.0) that runs on our side with no account. Setup, a working example and commands: `studio/engine/hyperframes/README.md`.
+- Dec 29 plan, approved by the owner: use the effects in ONE of the two Shorts and make the other the usual way. Write down which is which in its script file.
+- Effects to use: a fast camera swipe between scenes, headline letters that fly in, and a flash, shake and sparks on the big hit. Make the sparks bigger than in the test clip and keep captions at the usual size (104).
+- The headline must be full size and readable at frame 0. Do not animate it in from nothing.
+- Compare "Stayed to watch" for both after about 3 days. The topics differ, so one pair is only a hint; repeat before deciding.
+
+## Text height (from Dec 29, 2026)
+- Captions now sit at y 1300 in the shared engine (they were at 1490), so app buttons and the title are less likely to cover them. The strict ad safe area is y 288 to 1248 and x 48 to 888.
+- Keep the main action above about y 1200, and put the on-screen tease at about y 1120 or higher so it does not sit on the captions.
+
 **Next topic:** tornado while driving. The engine fire Short teases it on screen ("Is that a tornado?").
 
 ## Used topics
