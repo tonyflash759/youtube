@@ -143,5 +143,14 @@ Fitted to our 15-20 second Shorts, one short line each:
 6. Exact ending: "Subscribe for a new car secret daily!"
 Use one rehook, two only if the Short stays under 20 seconds. Rehooks must be true. Skip the reel's "comment a word to get a doc" ask.
 
+## Avoid looking mass-produced (YouTube "inauthentic content" rule, checked Dec 30, 2026)
+YouTube allows AI-made videos to earn, but not videos that look built from one template. So the two Shorts made each night must differ from each other and from the last two in at least three of these:
+- Structure: rehook format, ranked list, "which one is right" test, true or false, short story, step by step.
+- Length: anywhere from about 13 to 30 seconds, whatever the idea needs.
+- Title wording: rotate question, warning, number, and "why" titles. Not always "... Do you ...?".
+- Place, weather, time of day, camera style, color mood and music.
+- Every script takes a clear side ("I'd never do this") that the facts support. Never invent personal experience.
+Unchanged unless the owner says so: Blake's voice, the old car, the exact ending line.
+
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread).
