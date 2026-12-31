@@ -170,5 +170,14 @@ Still 10 words or fewer, a mistake or a question, and always true. Don't use the
 - Doubt: "Think you can stop in time?"
 Also: make the best moment big and the last line strong, leave one question open until near the end, and frame it as what they could lose. Skip hooks that claim personal experience ("I tried this for 30 days").
 
+## Studio export, Dec 2 to Dec 29, 2026 (38 Shorts, 28,207 views, 9 net subscribers)
+- The export has no "stayed to watch" column. Watched % below is watch time divided by views and length. The six Dec 28-29 emergency Shorts had only 1 to 2 days of data.
+- 8 emergency Shorts: about 1,096 views each and 16.4 s watched. The other 30: about 645 views each and 11.2 s.
+- Best: stuck gas pedal (2,615 views, 81% watched). Next best watched among emergencies: deer 66%, black ice 60%, train 55%. Weakest: sinking 38%, wrong way 43%.
+- Weakest topics: quiet tips with no danger (headrest 14, tires 24 to 90, gas pump 94, oil 126, mirror tab 159). Avoid them, or turn them into a danger scene.
+- Longer is fine when the danger is strong: the 32 s gas pedal Short beat every shorter one.
+- Dead key fob (272%) and warming up (177%) look like odd replays. Don't learn from them.
+- Views were 76 and 31 on Dec 26 and 27, after posting stopped. Keep the 2 a day steady.
+
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread), headlights go out at night (hazards, switch off and on, high beams), locked in a trunk (glowing escape handle near the latch).
