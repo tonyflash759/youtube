@@ -171,12 +171,15 @@ Still 10 words or fewer, a mistake or a question, and always true. Don't use the
 Also: make the best moment big and the last line strong, leave one question open until near the end, and frame it as what they could lose. Skip hooks that claim personal experience ("I tried this for 30 days").
 
 ## Studio export, Dec 2 to Dec 29, 2026 (38 Shorts, 28,207 views, 9 net subscribers)
-- The export has no "stayed to watch" column. Watched % below is watch time divided by views and length. The six Dec 28-29 emergency Shorts had only 1 to 2 days of data.
+- A second export added "stayed to watch" (S) and average % viewed by those who stayed (P). Use these, not watch time divided by views. The six Dec 28-29 emergency Shorts had only 1 to 2 days of data.
+- Channel: S 46.1%, P 90%. Gas pedal: S 70.8%, P 130%. Next highest S: jump-start 56.8%, fog on windshield 54.2%, dry wipers 53.9%, train 53.8%, deer 53.1%.
+- Strong once people stay, weak opening: black ice (S 45.9%, P 95%), high beams in fog (S 40.0%, P 94%). Fix frame 0 and the first line.
+- Weak opening and weaker middle: sinking (S 35.9%, P 72%). Fair opening, weak middle: wrong way (S 47.7%, P 70%), tire (S 48.8%, P 74%).
+- Only 6 comments from 28,207 views. Keep an either/or question inside the story, but stop saying "Comment yes or no" out loud (that spot also showed a dip). Ask for the comment in the description.
 - 8 emergency Shorts: about 1,096 views each and 16.4 s watched. The other 30: about 645 views each and 11.2 s.
-- Best: stuck gas pedal (2,615 views, 81% watched). Next best watched among emergencies: deer 66%, black ice 60%, train 55%. Weakest: sinking 38%, wrong way 43%.
 - Weakest topics: quiet tips with no danger (headrest 14, tires 24 to 90, gas pump 94, oil 126, mirror tab 159). Avoid them, or turn them into a danger scene.
 - Longer is fine when the danger is strong: the 32 s gas pedal Short beat every shorter one.
-- Dead key fob (272%) and warming up (177%) look like odd replays. Don't learn from them.
+- Dead key fob (P 434%) and warming up (P 202%) look like odd replays. Don't learn from them.
 - Views were 76 and 31 on Dec 26 and 27, after posting stopped. Keep the 2 a day steady.
 
 ## Used topics
