@@ -126,7 +126,7 @@ Looked at 24 breakout titles and studied two closely. Both are animated like our
 - **Blender** (`pip install bpy`, free): far more realistic light, trees and paint than our engine, but about 8 seconds per picture at 540x960, so over an hour for a full Short. Idea from the reel the owner sent (@darveloff): full car model, real materials, low chase camera, sparks, real hills, motion blur; show the best picture first; number the steps.
 - Take from short-form-video: one idea per video, open a question in the first 3 seconds and answer it last, uneven cuts every 2 to 4 seconds, strongest picture first, last frame that looks like the first, and headlines at least 120 px from the top.
 
-**Next topic:** headlights go out while driving at night. The hydroplaning Short teases it on screen ("Lights out!").
+**Next topic:** a bee in the car while driving. The trunk Short teases it on screen ("Bee in your car!").
 
 **Effects comparison, both go public Jan 2, 2027:** tornado (8 am, with HyperFrames) and hydroplaning (7 pm, the usual way). The posting times differ too, so read the result with care.
 
@@ -156,7 +156,8 @@ Unchanged unless the owner says so: the voices below, the old car, the exact end
 - Keep using an AI voice for every Short, including the headlights one. Do not use the owner's own recording.
 - **The owner picked two new voices to replace Blake: Alex and Edward.** Use one each night in each Short: Alex in the first, Edward in the second, then swap the order the next night so posting time doesn't favor one. The headlights Short uses Alex. Write the voice in the results log for each Short, and after about 6 Shorts each compare stay-to-watch and tell the owner.
 - Speko `audio_synthesize`: voice `Alex` or `Edward`, model `inworld-tts-2`, constraints {allowedProviders:{tts:['inworld']}}. About $0.022 per 1,000 characters. Every render sounds a little different, so make it once and keep the file. They speak about 25% slower than Blake: keep scripts tight and trim long pauses.
-- Headlights go out at night script (checked facts; keep the exact usual ending line): Your headlights just died! Do you slam the brakes? / Don't. / The driver behind you may not have time to stop. / So, high beams or hazards first? / Hit your hazards. / Now people can see you. / But you still can't see the road. / So here's the secret. / Flip your headlights off and on, then try your high beams. / One of them might still work. / Then slow down gently, and pull off somewhere safe. / I'd never drive home like that. / Subscribe for a new car secret daily!
+- Voice log: headlights die (Jan 3, 2027, 8 am) = Alex; locked in a trunk (Jan 3, 7 pm) = Edward. Next night swap: Edward in the first, Alex in the second.
+- `studio/engine/trim.py` shortens long pauses after `align.py`, so these slower voices stay tight. Run it from the story folder.
 - `studio/engine/voice/check-words.py` checks any voice file's words offline (sherpa-onnx with the parakeet model from its GitHub releases).
 
 ## Hook types to rotate (ideas from coreyhaines31/marketingskills, MIT; read Dec 30, 2026, not installed)
