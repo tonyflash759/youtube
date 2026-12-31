@@ -182,5 +182,14 @@ Also: make the best moment big and the last line strong, leave one question open
 - Dead key fob (P 434%) and warming up (P 202%) look like odd replays. Don't learn from them.
 - Views were 76 and 31 on Dec 26 and 27, after posting stopped. Keep the 2 a day steady.
 
+## Niche research, public YouTube search, Dec 31, 2026
+377 car Shorts from 16 searches (search favours popular videos, so treat as clues, not proof).
+- Strongest subjects: getting out of a car in an emergency, hidden features, brakes failing, sinking, correct driving basics. Weak: bees (typical about 1,000 views), tire blowouts, "3D animation" explainers of parts.
+- Titles with hidden/secret: typical 59,000 views against 10,000 without. Titles with a question mark: 1,400 against 17,500. Never/don't: 1,800 against 14,000. Try plain titles such as "What To Do If..." or "How To Escape..." on some Shorts and compare.
+- The animated winners (Zack D. Films) show a PERSON in trouble: hands on the glass, a scared face, the driver's own view. Show hands or the driver's view early, not only the car from outside.
+- Captions on winners are small, 2 to 3 words, and leave the picture clear.
+- Next topics to check for facts: child locks trap you in the back seat, how to get out when the doors will not open, headrest and window myths, being followed while driving.
+- Also trying: soft background blur and gliding camera moves.
+
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread), headlights go out at night (hazards, switch off and on, high beams), locked in a trunk (glowing escape handle near the latch).
