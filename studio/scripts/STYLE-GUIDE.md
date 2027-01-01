@@ -191,5 +191,11 @@ Also: make the best moment big and the last line strong, leave one question open
 - Next topics to check for facts: child locks trap you in the back seat, how to get out when the doors will not open, headrest and window myths, being followed while driving.
 - Also trying: soft background blur and gliding camera moves.
 
+## Blur, glide and faces, Jan 1, 2027
+- Blurred background: draw the world first through a canvas blur, then the subject sharp on top. Used in the bee and back door Shorts.
+- Open on a worried face or hands, not on the car. Compare these two with older Shorts before making it a rule.
+- Plain title test: "What To Do If Your Back Door Won't Open" against the question title on the bee Short.
+- Views and watch data now come from the Windsor.ai connector (read only, about 1-2 days behind).
+
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread), headlights go out at night (hazards, switch off and on, high beams), locked in a trunk (glowing escape handle near the latch), bee in the car while driving (hands on the wheel, pull over, windows down), back door won't open from inside (child lock, outside handle still works).
