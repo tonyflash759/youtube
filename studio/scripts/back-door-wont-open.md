@@ -29,9 +29,7 @@ Did you know the outside handle still works? Yes or no?
 Subscribe for a new car secret daily!
 #shorts #cartips #cars #childlock #carsafety
 
-3D car: "Car Concept" by Eric Chadwick / Darmstadt Graphics Group (Khronos glTF Sample Assets), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (modified)
 
-(Keep the credit line. The car model's free license requires it.)
 
 ## Fact check (read as search excerpts, not full pages)
 - With the child lock on, the inside handle does nothing. To open it, unlock the door, lower the rear window, reach out and pull the outside handle (Honda manual): https://www.honda.ca/Content/ownermanuals/htmlPublication/a7354496a48d4610286a7a2f261086de020a____/20180926/GUID-B9D0A273-A5B1-4CFB-B722-A3435C84A508.html
