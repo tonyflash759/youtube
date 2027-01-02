@@ -201,5 +201,11 @@ Also: make the best moment big and the last line strong, leave one question open
 - The being followed Short was made with HyperFrames (2D cartoon, keyframes, its captions, camera shake and sounds) instead of our three.js engine. Compare its views with the 3D Shorts before choosing one.
 - Good for maps, phones, signs and faces. Renders in about 2 minutes. Its music needs a sign-in, so the beat is still ours.
 
+## Main character (owner's choice, Jan 1, 2027)
+- Every new Short stars the same guy: Mexican, black swept-up hair, round black glasses, plain blue shirt, dark jeans, white shoes with red soles, black watch. No country name, flag or other writing on his clothes.
+- His 3D model is in studio/engine/character/index.html (three.js, made for HyperFrames). Reuse its functions so he always looks the same. He is also the channel's profile picture.
+- He is the driver. Show his face and his reactions. Keep the facts accurate and the jokes about the situation, never about him being Mexican.
+- Story idea from a Short with 1 million views in a day (CarChaotic, BMW): start mid-story, one problem that keeps growing, a twist, a last shot that loops to the first, small funny signs. Use the idea, never their jokes or characters.
+
 ## Used topics
 Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror tab, seatbelt lock, recirculate button, tires, gas pump, oil, dead key fob, sun visor, headrest, side mirrors, foggy windshield, sitting too close to the steering wheel, brake failure, stuck gas pedal, hood flying open, stuck on train tracks, car sinking in water (window glass stamp), power line on your car, deer in the road, wrong-way driver, tire blowout (bubble on the side of the tire), black ice (bridges freeze first), dust storm (lights off, foot off the brake), engine fire (keep the hood shut, 100 feet away), tornado while driving (never hide under a bridge), hydroplaning (ease off the gas, check tread), headlights go out at night (hazards, switch off and on, high beams), locked in a trunk (glowing escape handle near the latch), bee in the car while driving (hands on the wheel, pull over, windows down), back door won't open from inside (child lock, outside handle still works), being followed while driving (never drive home, four right turns, call 911, police station).

@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<style>*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#ffb52e}#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat"}#cv{position:absolute;inset:0;width:800px;height:800px}</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="6" data-width="1080" data-height="1920"><canvas id="cv" width="1600" height="1600"></canvas>
+</div>
+
+<script type="module">
+import * as T from "three";import{RoomEnvironment}from"./lib/RoomEnvironment.js";import{RoundedBoxGeometry as RB}from"./lib/RoundedBoxGeometry.js";
+const R=new T.WebGLRenderer({canvas:document.getElementById("cv"),antialias:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(1600,1600,false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=.88;
+const S=new T.Scene();S.background=new T.Color(0xffb52e);S.fog=new T.Fog(0xffb52e,11,24);S.environment=new T.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.5;
+const V=(x,y,z)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},bk=(a,b,x)=>{x=cl((x-a)/(b-a))-1;return 1+2.4*x*x*x+1.4*x*x};
+const sun=new T.DirectionalLight(0xfff0dc,2.7);sun.position.set(-4,8,7);sun.castShadow=true;sun.shadow.mapSize.set(1536,1536);Object.assign(sun.shadow.camera,{left:-5,right:5,top:6,bottom:-5,far:30});sun.shadow.bias=-.0006;sun.shadow.normalBias=.02;S.add(sun);const rim=new T.DirectionalLight(0x8ad8ff,1.6);rim.position.set(5,5,-6);S.add(rim);S.add(new T.HemisphereLight(0xffffff,0xff9a3a,.7));
+const M=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.6,...o});
+const skin=M(0xc98a5c,{roughness:.55}),skD=M(0xb5744a),jer=M(0x2f7df0,{roughness:.75}),wht=M(0xffffff,{roughness:.5}),red=M(0xd8202f),jean=M(0x232a42,{roughness:.9}),hair=M(0x15100f,{roughness:.42}),blk=M(0x101014,{roughness:.25}),brn=M(0x3a1c0c,{roughness:.25}),gold=M(0xd8a63a,{metalness:.8,roughness:.3});
+const add=(g,m,x,y,z,p)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o},sph=(r,m,x,y,z,p,s)=>{const o=add(new T.SphereGeometry(r,36,26),m,x,y,z,p);if(s)o.scale.set(...s);return o},box=(a,b,c,r,m,x,y,z,p)=>add(new RB(a,b,c,5,r),m,x,y,z,p);
+const fl=add(new T.PlaneGeometry(80,80).rotateX(-Math.PI/2),M(0xffb52e,{roughness:1}),0,0,0,S);fl.castShadow=false;const disc=add(new T.CircleGeometry(1.75,72).rotateX(-Math.PI/2),M(0xff7a3c,{roughness:1}),0,.006,0,S);disc.castShadow=false;
+const G=new T.Group();S.add(G);const up=new T.Group();G.add(up); // torso origin at hips
+sph(.4,jean,0,.02,0,up,[1.05,.62,.8]);{const q=add(new T.CylinderGeometry(.462,.45,.1,48),brn,0,.1,0,up);q.scale.z=.76;box(.17,.12,.05,.02,gold,0,.1,.35,up)}
+const to=new T.Group();up.add(to);to.scale.z=.74;const pr=[[0,.1],[.44,.1],[.455,.16],[.45,.4],[.47,.65],[.46,.8],[.38,.93],[.22,1.0],[0,1.02]].map(q=>new T.Vector2(...q));add(new T.LatheGeometry(new T.SplineCurve(pr.slice(1,-1)).getPoints(50).concat([pr[8]]),60),jer,0,0,0,to);
+const tex=(f)=>{const c=document.createElement("canvas");c.width=512;c.height=256;f(c.getContext("2d"));const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t},dec=(txt,fs,h,y,a0,a)=>{const m=M(0xffffff,{transparent:true,roughness:.7,map:tex(g=>{g.fillStyle="#fff";g.font=`900 ${fs}px Montserrat, Arial`;g.textAlign="center";g.textBaseline="middle";g.fillText(txt,256,132)})});const o=add(new T.CylinderGeometry(.482,.466,h,40,1,true,a0-a/2,a),m,0,y,0,to);o.castShadow=false};
+document.fonts.load('900 100px Montserrat').catch(()=>{});
+
+const col=add(new T.TorusGeometry(.205,.045,14,44),jer,0,.985,0,to);col.rotation.x=Math.PI/2;add(new T.CylinderGeometry(.15,.17,.3,28),skin,0,1.08,0,up);
+// head
+const H=new T.Group();up.add(H);H.position.set(0,1.14,.02);const hd=new T.Group();H.add(hd);hd.position.y=.5;
+sph(.54,skin,0,0,0,hd,[.96,1.02,.9]);sph(.36,skin,0,-.25,.07,hd,[1.08,.82,.95]);for(const s of[-1,1]){sph(.13,skin,s*.52,-.04,0,hd,[.55,1,.8]);sph(.07,skD,s*.565,-.04,.03,hd,[.4,1,.8])}
+sph(.085,skD,0,-.09,.5,hd,[1.05,.9,.9]);
+const hc=new T.Mesh(new T.SphereGeometry(.565,48,30,0,6.2832,0,1.42),hair);hc.scale.set(.98,1.04,.95);hc.position.set(0,.02,-.03);hc.rotation.x=-.6;hc.castShadow=true;hd.add(hc);const hb=sph(.5,hair,0,.02,-.11,hd,[1.0,.98,.86]);
+for(const[x,y,z,r,rz]of[[-.27,.4,.22,.2,.5],[-.1,.48,.27,.23,.25],[.1,.52,.27,.25,0],[.29,.45,.2,.21,-.45],[-.2,.5,.02,.25,.3],[.1,.56,.02,.3,0],[.28,.46,-.04,.24,-.4]]){const o=sph(r,hair,x,y,z,hd,[1.25,.72,1.1]);o.rotation.set(-.35,0,-rz+.12)}for(const s of[-1,1])box(.04,.17,.11,.018,hair,s*.488,.1,.11,hd);
+const eyes=[],lids=[],brs=[];for(const s of[-1,1]){const E=new T.Group();E.position.set(s*.2,.03,.435);E.rotation.y=s*.16;hd.add(E);sph(.125,wht,0,0,0,E,[1,1.08,.5]);const p=sph(.068,brn,0,0,.05,E,[1,1,.45]);sph(.036,blk,0,0,.026,p,[1,1,.6]);sph(.02,new T.MeshBasicMaterial({color:0xffffff}),.025,.028,.045,p);eyes.push(p);const l=sph(.134,skin,0,0,.004,E,[1,1.1,.56]);lids.push(l);
+const g=add(new T.TorusGeometry(.175,.024,16,48),blk,0,-.005,.1,E);g.scale.set(1.04,.94,1);const ln=add(new T.CircleGeometry(.17,40),new T.MeshStandardMaterial({color:0xcfefff,transparent:true,opacity:.13,roughness:.05,metalness:.2}),0,-.005,.1,E);ln.castShadow=false;
+const b=box(.24,.06,.07,.028,hair,s*.2,.27,.475,hd);brs.push([b,s])}
+
+const br=add(new T.CapsuleGeometry(.02,.06,6,12),blk,0,.04,.56,hd);br.rotation.z=Math.PI/2;for(const s of[-1,1]){const A=V(s*.385,.05,.5),B=V(s*.535,.04,.02),d=B.clone().sub(A),q=add(new T.CylinderGeometry(.017,.017,d.length(),12),blk,0,0,0,hd);q.position.copy(A).addScaledVector(d,.5);q.quaternion.setFromUnitVectors(V(0,1,0),d.normalize())}
+const mo=new T.Group();hd.add(mo);mo.position.set(0,-.25,.425);mo.rotation.x=.18;const sh=new T.Shape();sh.moveTo(-.17,.03);sh.quadraticCurveTo(0,-.02,.17,.03);sh.quadraticCurveTo(.13,-.15,0,-.155);sh.quadraticCurveTo(-.13,-.15,-.17,.03);const mg=add(new T.ExtrudeGeometry(sh,{depth:.02,bevelEnabled:true,bevelSize:.012,bevelThickness:.012,bevelSegments:3,curveSegments:24}),M(0x5a1418),0,0,0,mo);const th=box(.25,.05,.02,.01,wht,0,-.012,.035,mo);
+// limbs
+const UY=V(0,1,0),seg=(r1,r2,m)=>{const o=add(new T.CylinderGeometry(r2,r1,1,28),m,0,0,0,G);return(a,b)=>{const d=b.clone().sub(a);o.position.copy(a).addScaledVector(d,.5);o.scale.y=d.length();o.quaternion.setFromUnitVectors(UY,d.normalize())}},ik=(a,b,l1,l2,po)=>{const d=b.clone().sub(a);let L=Math.min(d.length(),l1+l2-.002);d.normalize();const e=a.clone().addScaledVector(d,L),x=(L*L+l1*l1-l2*l2)/(2*L),h=Math.sqrt(Math.max(0,l1*l1-x*x)),p=po.clone().addScaledVector(d,-po.dot(d)).normalize();return[a.clone().addScaledVector(d,x).addScaledVector(p,h),e]};
+const leg=s=>{const a=seg(.2,.165,jean),b=seg(.165,.155,jean),k=sph(.168,jean,0,0,0,G),cu=add(new T.CylinderGeometry(.168,.168,.1,28),M(0x3a4464),0,0,0,G),F=new T.Group();G.add(F);box(.27,.16,.5,.075,wht,0,.02,.1,F);box(.29,.07,.54,.03,red,0,-.075,.1,F);box(.28,.05,.14,.02,jer,0,.05,.02,F);return(h,f,rx)=>{const[m,e]=ik(h,f,.54,.54,V(s*.12,0,1));a(h,m);b(m,e);k.position.copy(m);cu.position.copy(e).add(V(0,.06,0));F.position.copy(e).add(V(0,-.02,0));F.rotation.set(rx,s*.16,0)}},LL=leg(-1),LR=leg(1);
+const arm=s=>{const a=seg(.15,.125,jer),c=seg(.136,.136,jer),b=seg(.098,.082,skin),sp=sph(.152,jer,0,0,0,G),k=sph(.1,skin,0,0,0,G),u2=seg(.1,.1,skin),Hn=new T.Group();G.add(Hn);sph(.115,skin,0,.08,0,Hn,[1,1.1,.62]);const fs=[];for(let i=0;i<4;i++){const f=new T.Group();f.position.set((i-1.5)*.056,.165,0);Hn.add(f);const q=add(new T.CapsuleGeometry(.029,.11,6,12),skin,0,.06,0,f);f.rotation.z=-(i-1.5)*.1;fs.push(f)}const t=new T.Group();t.position.set(-s*.09,.05,.01);Hn.add(t);add(new T.CapsuleGeometry(.034,.1,6,12),skin,0,.07,0,t);if(s<0){const w=add(new T.CylinderGeometry(.095,.095,.06,28),blk,0,-.05,0,Hn)}
+return(sh,h,po,curl,thumb,dir,fz)=>{const[m,e]=ik(sh,h,.45,.43,po);sp.position.copy(sh);const mid=sh.clone().lerp(m,.72);a(sh,mid);c(sh.clone().lerp(m,.66),sh.clone().lerp(m,.76));u2(mid,m);k.position.copy(m);b(m,e);Hn.position.copy(e);const y=(dir||e.clone().sub(m)).clone().normalize(),z=fz.clone().addScaledVector(y,-fz.dot(y)).normalize(),x=y.clone().cross(z);Hn.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(x,y,z));fs.forEach((f,i)=>{f.rotation.x=curl*1.9;f.scale.y=1-.35*curl});t.rotation.z=s*(.75+.8*thumb);t.scale.setScalar(1+.25*thumb)}},AL=arm(-1),AR=arm(1);
+const cam=new T.PerspectiveCamera(29,1,.1,60),L=.8,DT=2*L*2.75;
+const mix=(a,b,k)=>a.clone().lerp(b,k);
+const BG=(()=>{const c=document.createElement("canvas");c.width=c.height=1024;const g=c.getContext("2d"),q=g.createRadialGradient(512,470,60,512,512,640);q.addColorStop(0,"#ffd84a");q.addColorStop(.6,"#ffa31e");q.addColorStop(1,"#ff5a2c");g.fillStyle=q;g.fillRect(0,0,1024,1024);g.fillStyle="rgba(255,255,255,.13)";for(let i=0;i<14;i++){const a=i/14*6.2832;g.beginPath();g.moveTo(512,500);g.lineTo(512+1200*Math.cos(a),500+1200*Math.sin(a));g.lineTo(512+1200*Math.cos(a+.2),500+1200*Math.sin(a+.2));g.fill()}const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t})();
+function renderAt(t){
+const u=cl(t/2.1),pD=u<.75?u*1.1428:.857+(1-(1-(u-.75)/.25)**2)*.143,D=DT*pD,w=1-sm(1.75,2.1,t),ph=D/(2*L);
+const zr=D-DT,ft=off=>{const q=ph+off,n=Math.floor(q),f=q-n;if(f<.5){const k=sm(0,.5,f);return[2*L*(n-.25-off+k)-DT-zr+2*L*0,Math.sin(k*3.1416)*.2*w,.5*Math.cos(k*3.1416)*w]}return[2*L*(n+.75-off)-DT-zr,0,-.25*(f-.75)*w*0]};
+const j=cl((t-4.3)/.75),air=Math.sin(j*3.1416)*.62*(j>0&&j<1?1:0),crouch=(sm(4.1,4.25,t)-sm(4.28,4.4,t))*.2+(sm(5.02,5.1,t)-sm(5.12,5.35,t))*.2,sp=sm(4.28,5.05,t)*6.2832;
+G.position.set(0,air,zr);G.rotation.y=sp;
+const bob=-.045*w*Math.cos(ph*4*3.1416)-.03*w,idle=Math.sin(t*3.6)*.012*(1-w),hy=1.2+bob+idle-crouch,sway=Math.sin(ph*6.2832+1.57)*.05*w;
+up.position.set(sway*-1,hy,0);up.rotation.set(.05*w+crouch*.9,Math.sin(ph*6.2832)*-.1*w,sway*.6);
+const wv=sm(3.1,3.35,t)-sm(3.95,4.15,t),gl=sm(2.2,2.5,t)-sm(2.85,3.1,t),tu=bk(5.15,5.45,t)*(t>5.15?1:0);
+H.rotation.set(-.04*w+.1*gl-.06*tu-crouch*.5,-.14*wv+.1*tu+Math.sin(ph*6.2832)*.06*w,.1*wv-.08*tu+Math.sin(t*2.2)*.02);hd.position.y=.5+bob*.3;
+const a=ft(0),b=ft(.5),hp=(x)=>V(up.position.x+x,hy-.06,0),tk=air*.45,fa=V(.22,.2-.0+a[1]+tk,a[0]),fb=V(-.22,.2+b[1]+tk*.8,b[0]);LR(hp(.2),fa,a[2]+air*.5);LL(hp(-.2),fb,b[2]+air*.4);
+up.updateMatrix();const sP=x=>V(x,.82,0).applyMatrix4(up.matrix),sw=Math.sin(ph*6.2832+1.57);
+const rest=s=>V(s*.66,1.25+idle+bob-crouch*1.2,.1),wk=s=>V(s*.64,1.28+bob+.12*Math.abs(sw),.08+s*sw*.42);let hr=mix(rest(1),wk(1),w),hl=mix(rest(-1),wk(-1),w);
+const sprd=sm(4.25,4.45,t)-sm(4.95,5.15,t);hr.add(V(.3*sprd,.75*sprd,0));hl.add(V(-.3*sprd,.75*sprd,0));
+// fix glasses with right hand, wave with left, thumbs up at end
+const gT=V(.56,2.72+.03*Math.sin(cl((t-2.5)/.3)*3.14),.62);hr=mix(hr,gT,gl);const wT=V(-1.0+.13*Math.sin((t-3.3)*17),2.5,.3);hl=mix(hl,wT,wv);hr=mix(hr,V(.6,2.22,.72),cl(tu,0,1.1));
+const po=s=>V(s*.5,-.5,-.9),F=V(0,0,1);const dn=(s,k)=>k>0?mix(V(0,-1,.1),V(0,1,0),k):null;
+AR(sP(.5),hr,mix(po(1),V(1,-.8,-.2),Math.max(gl,tu)),Math.max(.35*(1-gl)*(1-tu),.25*gl,cl(tu)),tu,tu>.02?mix(V(0,-.5,.4),V(-1,.12,.25),cl(tu)):gl>.02?mix(V(0,-1,.2),V(-.75,.6,-.25),gl):null,tu>.02?V(-.25,0,-1):mix(V(-1,0,.1),V(0,.3,1),gl));
+AL(sP(-.5),hl,mix(po(-1),V(-1,-.8,-.1),wv),.35*(1-wv),.1,wv>.02?V(.35*Math.sin((t-3.3)*17-.5),1,0).multiplyScalar(1):null,mix(V(1,0,.1),F,wv));
+const bl=[.9,2.7,3.6,5.6].reduce((m,x)=>Math.max(m,1-Math.abs(t-x)/.09),0);lids.forEach(l=>{l.visible=bl>.05;l.scale.y=1.1*cl(.4+bl);l.position.y=.1*(1-cl(bl*1.4))});eyes.forEach(p=>p.position.x=.02*wv);brs.forEach(([o,s])=>{const r=.05*gl+.045*wv+.05*tu;o.position.y=.262+r;o.rotation.z=-s*(.1+r)});
+const sml=.75+.35*Math.max(wv,tu)+.25*sprd;mg.scale.set(.85+.2*sml,sml,1);th.scale.x=.85+.2*sml;
+const k=sm(0,2.1,t);cam.position.set(.25-.25*k,2.35-.15*k,8.9);cam.lookAt(0,1.95-.02*k,0);fl.visible=disc.visible=false;S.fog=null;S.background=BG;cam.fov=19.5;cam.updateProjectionMatrix();cam.position.set(-.35,2.9,6.2);cam.lookAt(.06,2.79,.1);H.rotation.set(-.02,-.05,.07);R.render(S,cam);document.title="done"}
+addEventListener("hf-seek",e=>renderAt(e.detail.time));window.__hf=window.__hf||{};(window.__hf.buildReady=window.__hf.buildReady||{}).scene=document.fonts.ready.then(()=>renderAt(5.8));
+</script></body></html>
