@@ -1,0 +1,1 @@
+cd /tmp/claude-0/s/954061900213/scratchpad/ig; for n in "$@"; do rm -rf s/$n/web/sheet; timeout 110 node r.js $n s "$T" & done; wait; for n in "$@"; do [ -d s/$n/web/sheet ] && ffmpeg -v error -y -pattern_type glob -i "s/$n/web/sheet/*.jpg" -vf "scale=215:-1,tile=9x2:padding=4" -frames:v 1 -update 1 s/$n/sheet.jpg; done

@@ -1,0 +1,6 @@
+zap(0,1.2,.4);add(boom(),0,.9);zap(2.4,1.6,.07);zap(4.2,1.0,.08);yay(4.4);zap(5.22,.6,.5);add(boom(),5.22,.8);nope(5.8);ding(6.4);ding(7.36)
+for i in range(3): add(beep(1336,.09),7.6+i*.14,.16)
+ding(8.82);quack(9.4);quack(9.8);fireS(10.74,14.1,.24);nope(11.25);ding(12.47);add(whoosh(.5),12.5,.45);add(thunk(),13.45,.7);ding(13.05);ding(14.4)
+for i in range(8): add(thunk(),14.5+i*.24,.22)
+yay(15.55)
+add(beep(880,.07),2.56,.25);add(beep(880,.07),3.2,.25);add(click(),3.8,.6)

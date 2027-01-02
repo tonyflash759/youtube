@@ -1,0 +1,9 @@
+const MOOD="day",SAFE=1;
+const SC=[[0,(t,u,e,s)=>{s.d=t*26;s.j=1;s.rx=-.0+.03;pose({t,br:1,m:"o",k:1.3,hx:-.15,j:.9});return()=>LK(.8,1.5,-5.6+.5*e,2.2,1.4,0,50)},t=>hook(t,"YOUR GAS PEDAL","IS STUCK!")],
+[1.55,(t,u,e,s)=>{s.d=t*24;s.j=.4;pose({t,br:.6,m:"grit",lx:t<2.8?-.8:.8,j:.5});return()=>face(2.5-.2*e,42,0,.12)},t=>choice(t,1.57,"KILL ENGINE",1.83,"NEUTRAL",3.1,0,3.65)],
+[4.03,(t,u,e,s)=>{s.d=t*20;pose({t,br:.1,m:"smile",k:1,hl:V(-.05,1.7,.85),hk:1,hz:-.08});return()=>face(2.6,42,0,.12)},t=>big(t,4.2,"CLICK. OFF.","#ffe14d",{fs:220,y:270})],
+[5.1,(t,u,e,s)=>{s.d=t*18;s.j=.6;s.cx=2.5-.9*e;s.cr=.08;pose({t,br:-1,m:"grit",k:1,st:.1*Math.sin(t*20),lean:.25*Math.sin(t*5),j:1.1});return()=>LK(1.3,1.95,-4.6,2.0,1.5,0,44)},(t,u)=>{big(t,5.9,"SO HEAVY!","#ff4050",{fs:230,j:5});g.save();g.fillStyle="#6ad8ff";for(let i=0;i<8;i++){const a=(t*1.5+i/8)%1;g.beginPath();g.ellipse(430+i*38,680+260*a,9,16,0,0,7);g.globalAlpha=1-a;g.fill()}g.restore()}],
+[6.83,(t,u,e,s)=>{const k=sm(.35,1.0,u);pds(t,k*(1+.04*Math.sin(t*40)),1);SH1.position.x=-1.02;SH2.position.set(-.42+2*(1-k)*.68,-.02-.38*k+.5*Math.sin(k*3.14),.15-.25*k);PG.rotation.x=.38;return()=>LK(-.1,61.0,9.3-.5*e,-.1,60.1,.3,38)},t=>t<8.25?num(1,"BOTH FEET ON BRAKE",t,6.88):t<9.25?num(2,"PUSH HARD",t,8.3):big(t,9.3,"DON'T PUMP","#ff4050",{fs:220})],
+[10.2,(t,u,e,s)=>{gear(t,3-sm(.4,.7,u));return()=>LK(.5-.2*e,60.9,8.2,.1,59.5,0,40)},t=>num(3,"NEUTRAL",t,10.3)],
+[11.39,(t,u,e,s)=>{const k=sm(0,1.2,u);s.d=40+14*k;s.cx=1.4+2.2*k;s.cr=-.16*Math.sin(k*3.14);pose({t,br:0,m:"smile",k:.5});return()=>LK(1.0,2.5,-7.4,2.3,1.0,0,46)},t=>t<12.2?num(4,"PULL OVER",t,11.44):num(5,"THEN SHUT IT OFF",t,12.22)],
+[13.04,(t,u,e,s)=>{pds(t,0,1);SH1.visible=SH2.visible=false;MAT.visible=true;MAT.rotation.z=.03*Math.sin(t*9);return()=>LK(.6,61.2,8.6-.8*e,.35,59.7,.2,38)},t=>t<14.4?num(6,"CHECK YOUR MAT",t,13.26):big(t,14.68,"IT'S THE MAT!","#ff4050",{fs:210,j:4})]];

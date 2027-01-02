@@ -1,0 +1,2 @@
+rain(0,15.5,.06);wind(0,15.5,.14);[add(thunk(),.03+i*.13,.35+.3*((i*7)%3)/2) for i in range(18)];thunder(.1,.4);[add(thunk(),2.4+i*.21,.18) for i in range(10)];yay(4.95);horn(6.15,.4,.24);horn(6.7,.5,.2);horn(7.3,.35,.2);nope(7.7);ding(9.02);ding(10.48);[add(thunk(),9+i*.24,.22) for i in range(26)];ding(11.72);yay(13.25);add(shing(),13.2,.4)
+add(beep(880,.07),3.24,.25);add(beep(880,.07),3.73,.25);add(click(),4.3,.6)

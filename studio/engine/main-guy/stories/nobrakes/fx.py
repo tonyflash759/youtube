@@ -1,0 +1,6 @@
+rumble(0,5.5,.25);wind(0,5.5,.2);nope(.7);horn(.2,.4,.18);horn(3.6,.8,.24);quack(4.5);quack(4.75);quack(5.0);quack(5.25);ding(5.64)
+for i in range(8): add(thunk(),5.7+i*.37,.45)
+yay(8.05);ding(8.67);add(thunk(),9.3,.9);ding(10.34)
+for i in range(10): add(click(),10.7+i*.19,.5)
+ding(11.91);noise(12.95,1.5,1400,3200,.45,1.2);nope(13.2)
+add(beep(880,.07),1.79,.25);add(beep(880,.07),2.56,.25);add(click(),3.2,.6)

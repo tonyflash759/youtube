@@ -1,0 +1,8 @@
+const MOOD="day",SAFE=1;
+const SC=[[0,(t,u,e,s)=>{s.d=t*17;const k=bk(0,.25,t);hod(1.72*Math.min(1.05,k)+.03*Math.sin(t*40));s.j=.9;pose({t,br:1,m:"o",k:1.3,pa:.6,hz:.25,j:.9});return()=>LK(-1.9,2.1,-4.2+.3*e,2.3,1.5,-.2,48)},t=>hook(t,"YOUR HOOD","JUST FLEW OPEN!")],
+[1.7,(t,u,e,s)=>{s.d=t*16;pose({t,br:.6,m:"grit",lx:t<2.8?-.8:.8,j:.5});return()=>face(2.5-.2*e,42,0,.12)},t=>choice(t,1.72,"SLAM BRAKES",1.94,"DUCK",3.0,0,3.4)],
+[3.79,(t,u,e,s)=>{s.d=t*7;s.rx=-.07;hod(1.72);smoke(s.cx-.9,.2,1.4,t*1.5,1.2,0xd5d8de,1.2);pose({t,br:-1,m:"grit",j:.7});return()=>LK(-1.4,1.7,-5.4,2.3,1.2,0,48)},t=>big(t,3.93,"SCREEECH!","#ffe14d",{fs:230,j:6})],
+[5.14,(t,u,e,s)=>{s.d=t*9;s.cz=-1.5;hod(1.72);SEMI.visible=true;SEMI.position.set(2.6,.03*Math.sin(t*40),10.5-6.6*e);SEMI.rotation.y=0;pose({t,br:1,m:"o",k:1.3,hy:.5,j:.8});s.j=.6;return()=>LK(-2.2+.3*e,3.0,-7.6,2.4,1.9,.8,50)},t=>big(t,5.5,"TRUCK! TRUCK!","#ff4050",{fs:220,j:7})],
+[7.17,(t,u,e,s)=>{s.d=t*10;hod(1.72);pose({t,br:-.2,m:"grit",k:.6,hz:.2});return()=>LK(-1.6,2.6,-6.6+.3*e,2.2,1.2,0,48)},t=>t<8.15?num(1,"OFF THE GAS",t,7.22):num(2,"STAY IN LANE",t,8.22)],
+[9.41,(t,u,e,s)=>{s.d=t*8;const k=bk(.1,.45,u);hod(1.5);HOD.position.y=1.36;pose({t,br:.9,m:"flat",bod:.1*k,lean:0,hx:.1,ly:-.2});up.position.y-=.8*k;up.updateMatrix();return()=>LK(2.05,1.5,-4.9+.3*e,2.16,1.42,0,40)},t=>t<10.4?num(3,"DUCK!",t,9.65):big(t,10.6,"LOOK THROUGH THE GAP","#5cff8a",{fs:160})],
+[12.17,(t,u,e,s)=>{s.d=3;s.cx=2.9;const k=sm(.75,1.35,u);hod(1.5*(1-k));G.visible=true;stand({t,x:1.55,z:-1.9,ry:1.15,br:k>.95?.1:-.5,m:k>.95?"smile":"grit",lean:.22*k,hr:V(-.25,2.9-1.15*k,.95),hl:V(-.65,2.9-1.2*k,.85),tu:0});return()=>LK(.3,2.0,-6.3+.3*e,2.1,1.25,-.5,46)},t=>t<12.85?num(4,"PULL OVER",t,12.22):num(5,"LATCH IT",t,12.9)]];

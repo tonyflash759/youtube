@@ -1,0 +1,2 @@
+add(boom(),.02,1);add(thunk(),0,1);add(shing(),.05,.6);noise(.3,1.5,1800,7000,.12,1);yay(4.9);nope(5.69);add(boom(),5.69,.5);nope(6.9);ding(8.14);[add(click(),8.9+i*.3,.55) for i in range(4)];ding(9.21);ding(10.25);add(beep(1200,.06),10.4,.2);add(beep(1350,.06),10.55,.2);ding(11.4);ding(12.63);add(click(),13.2,.9);nope(14.44);fireS(15.0,16.4,.3);add(boom(),15.02,.6);ding(15.9)
+add(beep(880,.07),2.36,.25);add(beep(880,.07),3.48,.25);add(click(),4.1,.6)

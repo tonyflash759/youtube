@@ -1,0 +1,6 @@
+add(boom(),0,1);noise(0,.5,300,5000,.7,7)
+for i in range(9): add(thunk(),.25+i*.18,.3)
+noise(4.5,1.3,1400,3200,.4,1.5);nope(4.7)
+for i in range(4): add(beep([784,988,1175,1568][i],.16),6.2+i*.28,.2)
+add(whoosh(.5),6.0,.4);add(whoosh(.5),6.7,.4);ding(7.5);ding(9.68);ding(12.5);[add(click(),13.74+i*.22,.6) for i in range(5)];add(boing() if 'boing' in globals() else beep(300,.2),15.1,.35);nope(15.2);ding(16.37);yay(16.5)
+add(beep(880,.07),2.18,.25);add(beep(880,.07),3.39,.25);add(click(),4.0,.6)

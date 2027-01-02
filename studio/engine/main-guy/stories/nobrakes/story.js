@@ -1,0 +1,9 @@
+const MOOD="day",SAFE=1;const hill=(a=.13)=>{cam.rotation.z+=a};
+const SC=[[0,(t,u,e,s)=>{s.d=t*24;s.j=1;s.rz=.03*Math.sin(t*14);pose({t,br:1,m:"o",k:1.3,j:.9});return()=>{LK(.8,1.5,-5.6+.5*e,2.2,1.4,0,48);hill()}},t=>hook(t,"YOUR BRAKES","JUST FAILED!")],
+[1.47,(t,u,e,s)=>{s.d=t*22;s.j=.4;pose({t,br:.6,m:"grit",lx:t<2.4?-.8:.8,j:.5});return()=>face(2.5-.2*e,42,0,.12)},t=>choice(t,1.49,"PANIC",1.79,"PUMP THEM",2.56,0,3.2)],
+[3.5,(t,u,e,s)=>{s.d=t*24;s.j=1;s.cx=2.3+.5*Math.sin(t*7);s.cr=.12*Math.cos(t*7);pose({t,br:1,m:"o",k:1.4,pa:1,j:1.2,hy:.5*Math.sin(t*14)});return()=>{LK(1.4,2.0,-4.8,2.2,1.5,0,46);hill()}},t=>big(t,3.69,"AAAAAH!","#ffe14d",{fs:280,j:9})],
+[4.44,(t,u,e,s)=>{s.d=t*24;s.j=1;DK.visible=false;G.visible=false;DUCK2.visible=true;DUCK2.position.set(-.37+.05*Math.sin(t*40),1.1+.1*Math.abs(Math.sin(t*16)),.1);DUCK2.rotation.set(0,.5*Math.sin(t*18),.16*Math.sin(t*22));return()=>LK(1.9,2.1,-2.9,2.15,1.65,0,46)},t=>big(t,4.69,"QUAAACK!","#ffe14d",{fs:270,j:9})],
+[5.59,(t,u,e,s)=>{const k=.5+.5*Math.sin(t*17);pds(t,k,0);SH2.visible=false;PG.visible=true;return()=>LK(-.1,61.0,9.0-.5*e,-.15,60.1,.3,38)},t=>{num(1,"PUMP IT FAST",t,5.64);const k=pop(6.95,t);if(k){const f=Math.min(1,(t-6.95)/1.3);g.save();g.translate(540,470);g.scale(k,k);RR(-330,-50,660,100,50,"#14101f");RR(-316,-36,632*Math.max(.12,f),72,36,f<.5?"#ff8a2a":"#22c55e");g.restore();txt("PRESSURE",540,475,72,"#fff",{s:k})}}],
+[8.62,(t,u,e,s)=>{gear(t,3+sm(.5,.8,u));return()=>LK(.5-.2*e,60.9,8.2,.1,59.5,0,40)},t=>num(2,"SHIFT LOWER",t,8.67)],
+[10.1,(t,u,e,s)=>{pbk(t,.15+.85*sm(.6,2.5,u));return()=>LK(.2,61.6,8.8,-.15,60.1,0,40)},t=>t<11.85?num(3,"PARKING BRAKE",t,10.34):big(t,11.91,"SLOOOOWLY","#5cff8a",{fs:220,y:310})],
+[12.91,(t,u,e,s)=>{const k=sm(0,1.2,u);s.d=t*9;s.cr=1.25*k;s.rz=.06;s.j=.8;smoke(s.cx+.6,.2,1.1,t*1.5,1.4,0xd5d8de,1.5);pose({t,br:1,m:"o",k:1.1,pa:.4,j:.8});return()=>LK(.2,2.0,-6.4,2.2,1.1,0,48)},t=>big(t,13.13,"TOO FAST = SKID","#ff4050",{fs:190,j:5})]];

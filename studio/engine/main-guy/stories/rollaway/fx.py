@@ -1,0 +1,2 @@
+rumble(0,2.2,.3);add(whoosh(.9),.2,.5);[add(thunk(),.2+i*.2,.3) for i in range(10)];yay(4.78);add(whoosh(.5),4.7,.5);rumble(4.6,5.75,.3);add(thunk(),5.75,1);add(boom(),5.75,.8);nope(6.3);quack(6.6);add(boom(),7.82,.7);noise(9,1.0,200,900,.35,1.5);nope(9.2);ding(10.32);rumble(10.2,12.5,.25);ding(11.26);horn(11.6,.4,.12);ding(13.48);add(thunk(),13.75,1);ding(14.54);[add(click(),14.6+i*.1,.7) for i in range(6)];yay(15.9)
+add(beep(880,.07),2.55,.25);add(beep(880,.07),3.68,.25);add(click(),4.2,.6)

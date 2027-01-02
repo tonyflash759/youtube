@@ -1,0 +1,2 @@
+engine() if 0 else rumble(0,.7,.4);add(thunk(),.45,.9);noise(.5,1.3,1800,7000,.14,1);add(whoosh(.9),1.1,.5);nope(4.15);horn(4.9,1.1,.4);rumble(4.9,6.3,.45);add(whoosh(1.0),4.95,.9);ding(7.02);ding(8.32);[add(click(),8.35+i*.3,.55) for i in range(9)];ding(9.8);add(click(),10.55,.8);ding(11.13);fireS(12.15,13.6,.25);add(boom(),12.2,.5);ding(13.92);ding(14.69);yay(15.5)
+add(beep(880,.07),2.3,.25);add(beep(880,.07),2.91,.25);add(click(),3.6,.6)
