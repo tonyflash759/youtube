@@ -3,10 +3,14 @@ Each `.txt` is the spoken script (Instagram ending). Videos are not stored here 
 
 ## YouTube queue
 Scheduled: lightning (Jan 6, 8 am), flood (Jan 6, 7 pm), sleepy (Jan 7, 8 am).
-Next open slot: Jan 7, 7 pm Central, then 2 a day at 8 am and 7 pm. Three uploads a day at most.
-Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff.
+Drafted in vidIQ with a time, still to be sent (3 uploads a day, resets 08:00 UTC): snow Jan 7 7 pm, pump Jan 8 8 am, truck Jan 8 7 pm, bump Jan 9 8 am, hotcar Jan 9 7 pm, ambulance Jan 10 8 am, wildfire Jan 10 7 pm, hail Jan 11 8 am.
+Next open slot after those: Jan 11, 7 pm Central, then 2 a day at 8 am and 7 pm.
+Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar.
 Do not upload roadrage to YouTube soon: it is close to the "being followed" Short.
 Already on YouTube in an older version, so Instagram only: blowout, deer, blackice, sinking, powerline, train, nobrakes, gaspedal, wrongway, hood, enginefire, tornado, hydro, headlights, trunk, dust.
+
+## Instagram
+50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar. The 24 hour limit opens again from 06:17 UTC on Jan 3.
 
 ## Fact sources
 - lightning: https://weather.gov/safety/lightning-cars
@@ -42,3 +46,15 @@ Already on YouTube in an older version, so Instagram only: blowout, deer, blacki
 - tsunami: https://www.weather.gov/safety/tsunami-alerts
 - fog: https://www.weather.gov/safety/fog-driving
 - wheeloff: https://www.continental-tires.com/tire-knowledge/retorquing-wheels/
+- sway: https://blog.nationwide.com/rv-towing-tips-for-preventing-trailer-sway/ , https://support.airstream.com/hc/en-us/articles/360030840992
+- seizure: https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html
+- sunglare: https://magazine.northeast.aaa.com/daily/life/cars-trucks/avoiding-glare-when-driving/
+- pulledover: https://www.michigan.gov/msp/services/safetytips/what-to-expect-during-a-traffic-stop , AAMVA "What to Do and Expect When Pulled Over" (Jan 2023)
+- schoolbus: https://www.nhtsa.gov/school-buses/reducing-illegal-passing-school-buses-0
+- rock: https://dit.sa.gov.au/ontherighttrack/driving_safely/be_ready_for_emergencies/broken_windscreen , https://www.howacarworks.com/advanced-driving/what-to-do-if-the-windscreen-shatters
+- exit: https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/everyday-driving-skills/negotiating-highways-and-interchanges
+- bikedoor: https://www.rospa.com/Road-Safety/Advice/Cyclists-and-motorcyclists/Dutch-Reach
+- garage: https://www.cdc.gov/carbon-monoxide/about/index.html
+- doglap: https://edmunds.com/car-safety/dog-safe-driving.html , https://www.minneapolis.aaa.com/magazine/safety/driving-your-pet
+- jumpstart: https://www.aaa.com/autorepair/articles/how-to-jump-a-battery-and-get-yourself-back-on-the-road
+- babycar: https://health.osu.edu/health/womens-health/when-baby-is-coming-before-you-reach-the-hospital
