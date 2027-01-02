@@ -1,0 +1,2 @@
+horn(0,1.75,.17);horn(1.78,1.95,.07);horn(3.76,1.05,.13);horn(4.85,1.5,.13);horn(6.4,1.35,.07);horn(7.8,3.4,.05);horn(11.3,1.1,.16);yay(4.0);nope(5.67);ding(6.6);ding(8.2);[add(click(),7.95+i*.35,.7) for i in range(5)];ding(10.2);ding(12.6);add(click(),12.5,.8);ding(13.9);add(thunk(),13.75,.6);ding(15.2);ding(17.1);add(whoosh(.35),17.35,.7);add(click(),17.35,.9);yay(18.4);ding(20.0);quack(21.3)
+add(beep(880,.07),2.06,.25);add(beep(880,.07),2.97,.25);add(click(),3.4,.6)
