@@ -5,12 +5,12 @@ Each `.txt` is the spoken script (Instagram ending). Videos are not stored here 
 Scheduled: lightning (Jan 6, 8 am), flood (Jan 6, 7 pm), sleepy (Jan 7, 8 am).
 Drafted in vidIQ with a time, still to be sent (3 uploads a day, resets 08:00 UTC): snow Jan 7 7 pm, pump Jan 8 8 am, truck Jan 8 7 pm, bump Jan 9 8 am, hotcar Jan 9 7 pm, ambulance Jan 10 8 am, wildfire Jan 10 7 pm, hail Jan 11 8 am.
 Next open slot after those: Jan 11, 7 pm Central, then 2 a day at 8 am and 7 pm.
-Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane, icewater, epipen, hitparked, stuckmud.
+Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane, icewater, epipen, hitparked, stuckmud, spider, hornstuck, coffee, mattress.
 Do not upload roadrage to YouTube soon: it is close to the "being followed" Short.
 Already on YouTube in an older version, so Instagram only: blowout, deer, blackice, sinking, powerline, train, nobrakes, gaspedal, wrongway, hood, enginefire, tornado, hydro, headlights, trunk, dust.
 
 ## Instagram
-50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane, icewater, epipen, hitparked, stuckmud. The 24 hour limit opens again from 06:17 UTC on Jan 3.
+50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane, icewater, epipen, hitparked, stuckmud, spider, hornstuck, coffee, mattress. The 24 hour limit opens again from 06:17 UTC on Jan 3.
 
 ## Fact sources
 - lightning: https://weather.gov/safety/lightning-cars
@@ -81,3 +81,8 @@ Already on YouTube in an older version, so Instagram only: blowout, deer, blacki
 - epipen: https://www.foodallergy.org/resources/recognizing-and-responding-reaction , https://www.redcross.org/take-a-class/resources/articles/anaphylaxis-awareness-and-response
 - hitparked: https://www.findlaw.com/injury/car-accidents/what-to-do-when-you-hit-a-parked-car.html , https://www.nolo.com/legal-encyclopedia/i-hit-a-parked-car-left-a-note-but-havent-heard-anything-am-i-still-liable.html
 - stuckmud: https://theaa.com/driving-advice/seasonal/muddy-car-parks , https://www.evanshalshaw.com/blog/what-to-do-if-your-car-is-stuck
+- icewater mix (2 parts rubbing alcohol, 1 part water): https://www.bobvila.com/articles/homemade-de-icer/ , https://www.farmersalmanac.com/whats-the-best-way-to-deice-a-frozen-windshield-24173
+- spider: https://www.aami.com.au/aami-informed/on-the-road/what-to-do-if-spider-in-the-car , https://www.racv.com.au/royalauto/transport/cars/car-spiders.html
+- hornstuck: https://www.1aauto.com/car-or-truck-horn-wont-stop-how-to-diagnose-a-stuck-horn/video/53758 , https://www.yourmechanic.com/article/how-to-turn-off-a-car-horn-by-olivia-marsh
+- coffee: https://www.redcross.org/take-a-class/resources/learn-first-aid/burns , https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649
+- mattress: https://living.geico.com/driving/auto/car-safety-insurance/secure-your-load-on-the-road , https://newsroom.aaa.com/2016/08/american-drivers-arent-securing-loads-road/
