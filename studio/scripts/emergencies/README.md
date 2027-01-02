@@ -5,12 +5,12 @@ Each `.txt` is the spoken script (Instagram ending). Videos are not stored here 
 Scheduled: lightning (Jan 6, 8 am), flood (Jan 6, 7 pm), sleepy (Jan 7, 8 am).
 Drafted in vidIQ with a time, still to be sent (3 uploads a day, resets 08:00 UTC): snow Jan 7 7 pm, pump Jan 8 8 am, truck Jan 8 7 pm, bump Jan 9 8 am, hotcar Jan 9 7 pm, ambulance Jan 10 8 am, wildfire Jan 10 7 pm, hail Jan 11 8 am.
 Next open slot after those: Jan 11, 7 pm Central, then 2 a day at 8 am and 7 pm.
-Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar.
+Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain.
 Do not upload roadrage to YouTube soon: it is close to the "being followed" Short.
 Already on YouTube in an older version, so Instagram only: blowout, deer, blackice, sinking, powerline, train, nobrakes, gaspedal, wrongway, hood, enginefire, tornado, hydro, headlights, trunk, dust.
 
 ## Instagram
-50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar. The 24 hour limit opens again from 06:17 UTC on Jan 3.
+50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain. The 24 hour limit opens again from 06:17 UTC on Jan 3.
 
 ## Fact sources
 - lightning: https://weather.gov/safety/lightning-cars
@@ -58,3 +58,17 @@ Already on YouTube in an older version, so Instagram only: blowout, deer, blacki
 - doglap: https://edmunds.com/car-safety/dog-safe-driving.html , https://www.minneapolis.aaa.com/magazine/safety/driving-your-pet
 - jumpstart: https://www.aaa.com/autorepair/articles/how-to-jump-a-battery-and-get-yourself-back-on-the-road
 - babycar: https://health.osu.edu/health/womens-health/when-baby-is-coming-before-you-reach-the-hospital
+- bearcar: https://www.cbsnews.com/colorado/news/bears-jefferson-county-conifer-cars , https://www.cbsnews.com/colorado/news/bear-jefferson-county-car-damage
+- deadlight: https://www.oregon.gov/odot/pages/winter-power-failure.aspx , https://www.12news.com/article/traffic/heres-what-to-do-when-the-traffic-signal-is-out/75-520776067
+- volcano: https://volcanoes.usgs.gov/volcanic_ash/vehicles.html , https://volcanoes.usgs.gov/volcanic_ash/what_can_i_do_vehicles.html
+- hitrun: https://acg.aaa.com/connect/blogs/4c/auto/dos-donts-hit-run-accident , https://blog.nationwide.com/what-to-do-after-a-hit-and-run-accident/
+- jackfall: https://www.aaa.com/autorepair/articles/how-to-change-a-tire-in-11-easy-steps
+- phonedrop: https://www.nhtsa.gov/book/countermeasures-that-work/distracted-driving/countermeasures/legislation-and-licensing/cell-phone-laws
+- wrongfuel: https://www.aviva.co.uk/insurance/motor/car-insurance/knowledge-centre/what-to-do-if-you-use-the-wrong-fuel/ , https://www.rac.co.uk/breakdown-cover/wrong-fuel-recovery/diesel-in-a-petrol-car , https://ageas.co.uk/solved/your-car/what-to-do-if-you-put-the-wrong-fuel-in-your-car
+- hotbrakes: https://www.nps.gov/romo/planyourvisit/mtn_driving.htm
+- couch: https://westerncentralnyaaa.com/node/41246 , https://info.oregon.aaa.com/watch-for-debris-this-fall/ , https://newsroom.aaa.com/2016/08/american-drivers-arent-securing-loads-road/
+- horse: https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225 (UK rule: 10 mph, 2 metres, no horn)
+- catengine: https://www.cbsnews.com/sacramento/news/cats-burrowing-in-unsuspecting-drivers-cars-veterinarian-shares-tips-on-how-to-avoid , https://vcahospitals.com/resources/lifestyle-cat/hazards-safety/cats-cars-and-cold-weather-safety
+- ballroad: https://static.nhtsa.gov/nhtsa/downloads/NTI/Responsible_Walk-Bike_Activities/ComboLessons/L3Handouts/L3.8012.pdf
+- dropoff: https://dmv.ri.gov/node/1266 , https://idrivesafely.com/driving-resources/how-to/wheels-go-off-road
+- chestpain: https://www.heart.org/en/news/2025/04/15/call-911-for-heart-attack-or-stroke-symptoms-or-just-drive-to-the-er , https://www.bannerhealth.com/healthcareblog/better-me/dont-drive-yourself-to-the-hospital-during-a-heart-attack
