@@ -1,0 +1,2 @@
+[add(beep(2300,.06),.5+i*.18,.25) for i in range(2)];[add(beep(2300,.06),1.5+i*.18,.25) for i in range(2)];add(whoosh(.4),4.7,.8);add(boom(),5.5,.9);add(thunk(),5.5,1);add(whoosh(.9),5.65,.8);[add(beep(1500-i*140,.07),5.8+i*.09,.12) for i in range(8)];quack(6.75);ding(7.1);ding(8.7);add(click(),9.75,.7);ding(11.0);yay(12.0);ding(13.15);[add(beep(2300,.06),14.4+i*.18,.2) for i in range(2)];add(whoosh(.5),14.75,.5)
+add(beep(880,.07),2.64,.25);add(beep(880,.07),3.65,.25);add(click(),4.2,.6)

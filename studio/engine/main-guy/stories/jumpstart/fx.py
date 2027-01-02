@@ -1,0 +1,2 @@
+[zap(.1+i*.38,.2,.28) for i in range(5)];zap(5.4,.6,.45);add(boom(),6.1,1.2);thunder(6.1,.5);noise(6.15,.6,200,4000,.5,4);ding(6.9);add(thunk(),7.2,.7);ding(8.3);add(thunk(),8.6,.7);ding(9.45);add(thunk(),9.98,.7);ding(10.95);add(thunk(),12.1,.9);yay(12.3);ding(14.34);[noise(14.5+i*.11,.08,200,1600,.3,6) for i in range(4)];rumble(14.95,16,.35)
+add(beep(880,.07),2.96,.25);add(beep(880,.07),3.94,.25);add(click(),4.45,.6)

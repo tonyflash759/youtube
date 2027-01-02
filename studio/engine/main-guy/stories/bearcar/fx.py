@@ -1,0 +1,3 @@
+def growl(a,d=.8,g=.5): x=t(d);f=70+14*np.sin(2*np.pi*9*x);add(lpf(np.tanh(3*np.sin(2*np.pi*np.cumsum(f)/sr))+.6*rng.normal(size=len(x)),900)*np.sin(np.pi*x/d)**.6,a,g)
+growl(.1,1.1,.5);yay(3.62);noise(3.9,.6,500,1500,.18,1);growl(4.8,.75,.8);add(boom(),4.8,.5);ding(5.55);ding(6.3);quack(6.9);ding(7.6);[add(beep(f,.1),7.8+i*.16,.2) for i,f in enumerate((1336,1209,1209))];ding(8.95);add(thunk(),8.9,.4);add(whoosh(.8),9.6,.7);growl(9.7,.6,.35);[noise(11.0+i*.28,.12,2000,8000,.25,20) for i in range(4)];ding(12.4);ding(13.75);add(beep(1100,.07),13.9,.25);add(beep(1100,.07),14.1,.25);add(thunk(),13.9,.4)
+add(beep(880,.07),1.75,.25);add(beep(880,.07),2.68,.25);add(click(),3.15,.6)

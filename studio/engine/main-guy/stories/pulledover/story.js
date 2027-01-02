@@ -1,0 +1,14 @@
+const MOOD="night",SAFE=1;
+CAR2.traverse(o=>{if(o.material&&o.material.color&&o.material.color.getHex()==0xe23b3b)o.material.color.setHex(0xf4f6fb)});
+const cop=(x,z,t)=>{CAR2.visible=BM2.visible=true;CAR2.position.set(x,0,z);CAR2.rotation.set(0,0,0);copL(t)};
+const OFC=prop(q=>{const h=mkFig(q,0xc98d62,0x1f3a8a,{leg:0x14204a}),n=M(0x14255e);add(new T.CylinderGeometry(.44,.36,.16,28),n,0,.34,0,h);add(new T.CylinderGeometry(.36,.36,.14,28),n,0,.22,0,h);box(.44,.04,.26,.02,blk,0,.17,-.38,h);sph(.07,M(0xffd24a,{metalness:.6,roughness:.3}),0,.3,-.38,h);sph(.07,M(0xffd24a,{metalness:.6,roughness:.3}),.13,1.25,-.29,q);box(.3,.06,.03,.02,M(0x3a2418),0,-.14,-.3,h)});
+const ofc=(x,z,r,t,k=0)=>{OFC.visible=true;OFC.position.set(x,.04*Math.abs(Math.sin(t*9))*k,z);OFC.rotation.set(0,r,.05*Math.sin(t*9)*k);OFC.scale.setScalar(1)};
+const INL=prop(q=>{const l=new T.PointLight(0xffe8b0,9,3.2,1.2);l.position.set(0,2.0,-.75);q.add(l);const o=box(.34,.06,.16,.03,B(0xfff6d0),0,2.09,-.35,q);o.castShadow=false},CAR);
+const SC=[[0,(t,u,e,s)=>{s.d=t*12;cop(2.6,6.2-.9*e,t);BM.visible=true;pose({t,br:1,m:"o",k:1.1,lx:.7,hy:.5*Math.sin(t*4),j:.5});return()=>LK(-.4,2.8,-7.0+.3*e,2.4,1.7,1,50)},t=>{flash(.35-t*3);hook(t,"YOU'RE GETTING","PULLED OVER!","#fff",Math.floor(t*6)%2?"#ff4050":"#4aa0ff")}],
+[1.54,(t,u,e,s)=>{s.d=t*9;cop(3.9,5.5,t);pose({t,br:.6,m:"grit",lx:t<2.4?-.8:.8,j:.4});return()=>face(2.5-.2*e,42,0,.12)},t=>choice(t,1.57,"JUMP OUT",1.83,"STAY IN",2.56,0,3.05)],
+[3.36,(t,u,e,s)=>{s.d=3;s.tr=0;s.cx=3.0;cop(3.0,7,t);const k=sm(0,.5,u);ofc(.4,4.0,-.2,t,1);stand({t,x:1.3-1.3*k,y:.5*Math.sin(k*3.14),z:-1.0-.6*k,ry:3.3,br:t>4.4?1:.3,m:t>4.4?"o":"smile",k:.9,w:0});return()=>LK(.1,2.4,-7.8+.3*e,.95,1.5,0,52)},t=>t<4.4?big(t,3.56,"HEY OFFICER!","#ffe14d",{fs:225}):big(t,4.46,"WRONG MOVE","#ff4050",{fs:240,j:5})],
+[5.46,(t,u,e,s)=>{const k=sm(0,1,u);s.d=40+9*u-3*u*u;s.cx=2.0+2.2*k;s.cr=-.16*Math.sin(k*3.14);cop(2.4+1.6*sm(.3,1.3,u),7,t);BM.visible=t<7.3;HZ.visible=t%.6<.35;pose({t,br:-.1,m:"flat"});return()=>LK(.2,2.9,-7.8,2.9,1.3,.5,49)},t=>t<6.6?num(1,"PULL OVER RIGHT",t,5.55):num(2,"CAR OFF",t,6.7)],
+[7.87,(t,u,e,s)=>{s.d=3;s.cx=4.0;cop(4.1,7,t);pose({t,br:t<8.75?.2:-.1,m:"flat",hy:0});return()=>face(t<8.75?3.0:2.55,42,-.1,.15)},t=>t<8.72?num(3,"STAY INSIDE",t,7.95):num(4,"HANDS ON WHEEL",t,8.95)],
+[10.27,(t,u,e,s)=>{s.d=3;s.cx=4.0;cop(4.1,7,t);const on=t>11.95;INL.visible=on;pose({t,br:.2,m:"smile",k:.5,hr:V(.25,2.7,.5),hk:sm(.9,1.3,u)*(1-sm(1.95,2.2,u))});return()=>face(3.1-.2*e,42,-.1,.15)},t=>{if(t<11.95)dark(.35);num(5,"INSIDE LIGHT ON",t,10.5)}],
+[12.68,(t,u,e,s)=>{s.d=3;s.cx=4.0;cop(4.1,8,t);INL.visible=true;ofc(2.25,-.25,-1.57,t,t<13?1:0);const r=t>14.3;pose({t,br:r?.3:.1,m:r?"o":"flat",k:.4+.3*Math.abs(Math.sin(t*10)),hy:.6,lx:.5,hr:V(.75,1.3,.5),hk:r?0:.7*sm(.5,1,u)});return()=>LK(2.6,2.3,-5.4+.2*e,3.05,1.45,0,48)},t=>t<14.3?big(t,13.34,"BEFORE YOU REACH...","#ffe14d",{fs:180}):num(6,"TELL HIM FIRST",t,14.4)]];
+

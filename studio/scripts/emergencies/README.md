@@ -5,12 +5,12 @@ Each `.txt` is the spoken script (Instagram ending). Videos are not stored here 
 Scheduled: lightning (Jan 6, 8 am), flood (Jan 6, 7 pm), sleepy (Jan 7, 8 am).
 Drafted in vidIQ with a time, still to be sent (3 uploads a day, resets 08:00 UTC): snow Jan 7 7 pm, pump Jan 8 8 am, truck Jan 8 7 pm, bump Jan 9 8 am, hotcar Jan 9 7 pm, ambulance Jan 10 8 am, wildfire Jan 10 7 pm, hail Jan 11 8 am.
 Next open slot after those: Jan 11, 7 pm Central, then 2 a day at 8 am and 7 pm.
-Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane.
+Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane, icewater, epipen, hitparked, stuckmud.
 Do not upload roadrage to YouTube soon: it is close to the "being followed" Short.
 Already on YouTube in an older version, so Instagram only: blowout, deer, blackice, sinking, powerline, train, nobrakes, gaspedal, wrongway, hood, enginefire, tornado, hydro, headlights, trunk, dust.
 
 ## Instagram
-50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane. The 24 hour limit opens again from 06:17 UTC on Jan 3.
+50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane, icewater, epipen, hitparked, stuckmud. The 24 hour limit opens again from 06:17 UTC on Jan 3.
 
 ## Fact sources
 - lightning: https://weather.gov/safety/lightning-cars
@@ -77,3 +77,7 @@ Already on YouTube in an older version, so Instagram only: blowout, deer, blacki
 - motodown: https://www.nsw.gov.au/driving-boating-and-transport/roads-safety-and-rules/motorcycles-and-scooters/first-aid , https://www.legion.org/riders/safety/222685/bystander
 - stroke: https://www.stroke.org/en/help-and-support/resource-library/fast-materials/fast-infographic , https://newsroom.heart.org/news/knowing-stroke-signs-can-save-a-life-when-every-minute-counts
 - whitecane: https://acb.org/whitecane , https://dmv.ri.gov/node/1351
+- icewater: https://ww1.aaa.com/autorepair/articles/how-to-deice-your-cars-windshield , https://11alive.com/article/news/verify/hot-water-deforst-car-cause-windshield-cracks/85-b60e47a6-a548-445f-8017-c498450e2d0e
+- epipen: https://www.foodallergy.org/resources/recognizing-and-responding-reaction , https://www.redcross.org/take-a-class/resources/articles/anaphylaxis-awareness-and-response
+- hitparked: https://www.findlaw.com/injury/car-accidents/what-to-do-when-you-hit-a-parked-car.html , https://www.nolo.com/legal-encyclopedia/i-hit-a-parked-car-left-a-note-but-havent-heard-anything-am-i-still-liable.html
+- stuckmud: https://theaa.com/driving-advice/seasonal/muddy-car-parks , https://www.evanshalshaw.com/blog/what-to-do-if-your-car-is-stuck
