@@ -1,0 +1,2 @@
+[add(click(),.1+i*.26,.7) for i in range(5)];rumble(0,1.4,.2);horn(3.25,.8,.45);nope(4.3);add(shing(),5.3,.25);ding(6.25);ding(7.25);noise(7.9,.5,900,3800,.15,2);nope(8.9);ding(9.6);[add(click(),9.5+i*.26,.5) for i in range(5)];ding(10.95);add(shing(),12.2,.2);ding(14.25);[add(click(),14.1+i*.26,.6) for i in range(6)];yay(15.72)
+add(beep(880,.07),1.62,.25);add(beep(880,.07),2.51,.25);add(click(),2.9,.6)

@@ -1,0 +1,3 @@
+def meow(a,d=.45,g=.25,k=1): x=t(d);f=np.interp(x,[0,.12,d],[620*k,900*k,520*k]);add(lpf(np.sign(np.sin(2*np.pi*np.cumsum(f)/sr))*.6+np.sin(2*np.pi*np.cumsum(f)/sr),2600)*np.sin(np.pi*x/d)**.8,a,g)
+meow(.1);meow(.75,.5);yay(3.55);rumble(3.6,4.5,.5);add(thunk(),4.45,.6);meow(4.55,.35,.3,1.3);nope(5.05);ding(5.75);ding(6.63);[add(thunk(),6.66+i*.14,.8) for i in range(5)];ding(7.41);horn(7.45,.5,.35);ding(8.57);meow(8.7,.35,.3,1.3);[add(click(),8.75+i*.12,.5) for i in range(8)];add(whoosh(.5),8.8,.5);ding(10.0);add(shing(),9.9,.2);nope(12.0);meow(12.3,.5);ding(12.95);meow(14.2,.6,.22,.9);ding(15.6);[add(thunk(),15.75+i*.35,.7) for i in range(3)];meow(16.3,.4)
+add(beep(880,.07),1.57,.25);add(beep(880,.07),2.52,.25);add(click(),3.1,.6)

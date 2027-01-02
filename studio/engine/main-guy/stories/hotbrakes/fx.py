@@ -1,0 +1,3 @@
+def squeal(a,d,g=.14): x=t(d);f=2100+120*np.sin(2*np.pi*6*x);add(np.sin(2*np.pi*np.cumsum(f)/sr)*(.7+.3*np.sin(2*np.pi*31*x))*np.minimum(1,np.minimum(x,d-x)*12),a,g)
+squeal(.1,1.3,.13);noise(.1,2.5,1500,6000,.15,.8);rumble(0,3,.35);rumble(5.1,7.6,.45);squeal(5.3,1.1,.17);fireS(6.5,7.6,.3);nope(6.95);ding(7.72);[add(click(),8.1+i*.09,.7) for i in range(3)];add(engine()[:int(1.6*sr)] if len(engine())>1.6*sr else engine(),9.1,.25);yay(9.3);ding(11.3);ding(12.75);noise(12.6,1.4,2500,8000,.18,1.2);ding(14.45);add(thunk(),14.7,.3);add(thunk(),15.3,.3);nope(16.1);nope(17.24);ding(18.6)
+add(beep(880,.07),3.26,.25);add(beep(880,.07),4.13,.25);add(click(),4.75,.6)

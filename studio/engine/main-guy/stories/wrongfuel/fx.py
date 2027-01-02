@@ -1,0 +1,2 @@
+noise(.05,1.0,400,1800,.25,1.5);nope(1.55);[noise(4.7+i*.16,.1,150,900,.35,15) for i in range(4)];rumble(5.0,5.6,.4);[add(thunk(),5.65+i*.27,.7) for i in range(8)];[noise(5.65+i*.27,.2,120,900,.5,8) for i in range(8)];nope(7.2);ding(8.0);ding(9.05);ding(10.5);add(thunk(),10.9,.7);ding(11.55);noise(11.6,1.3,200,900,.25,1);ding(13.15);horn(13.5,.3,.25);ding(14.5);[noise(14.9+i*.2,.18,300,1400,.25,6) for i in range(6)];yay(16.1);ding(17.4);add(shing(),17.95,.4)
+add(beep(880,.07),2.53,.25);add(beep(880,.07),3.3,.25);add(click(),4.1,.6)

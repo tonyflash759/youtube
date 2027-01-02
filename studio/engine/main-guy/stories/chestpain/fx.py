@@ -1,0 +1,2 @@
+[ (add(boom(),.1+i*.78,.55),add(boom(),.35+i*.78,.35)) for i in range(3)];rumble(0,2.4,.15);rumble(4.8,5.9,.5);yay(4.95);add(whoosh(.8),5.1,.6);nope(6.3);[add(boom(),6.0+i*.5,.35) for i in range(3)];ding(7.75);ding(8.65);ding(10.2);add(thunk(),10.5,.7);ding(11.05);[add(beep(f,.1),11.35+i*.16,.2) for i,f in enumerate((1336,1209,1209))];siren(12.3,14.6,.14);yay(12.65);ding(14.95);ding(16.25);yay(18.2)
+add(beep(880,.07),2.73,.25);add(beep(880,.07),3.92,.25);add(click(),4.5,.6)
