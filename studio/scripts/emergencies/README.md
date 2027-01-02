@@ -5,12 +5,12 @@ Each `.txt` is the spoken script (Instagram ending). Videos are not stored here 
 Scheduled: lightning (Jan 6, 8 am), flood (Jan 6, 7 pm), sleepy (Jan 7, 8 am).
 Drafted in vidIQ with a time, still to be sent (3 uploads a day, resets 08:00 UTC): snow Jan 7 7 pm, pump Jan 8 8 am, truck Jan 8 7 pm, bump Jan 9 8 am, hotcar Jan 9 7 pm, ambulance Jan 10 8 am, wildfire Jan 10 7 pm, hail Jan 11 8 am.
 Next open slot after those: Jan 11, 7 pm Central, then 2 a day at 8 am and 7 pm.
-Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain.
+Order: snow, pump, truck, bump, hotcar, ambulance, wildfire, hail, overheat, steering, rollover, fakecop, rollaway, breakdown, wipers, desert, ladder, crashscene, passout, carjack, kidbelt, gassmell, drunk, windy, snake, choking, tsunami, fog, wheeloff, then sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane.
 Do not upload roadrage to YouTube soon: it is close to the "being followed" Short.
 Already on YouTube in an older version, so Instagram only: blowout, deer, blackice, sinking, powerline, train, nobrakes, gaspedal, wrongway, hood, enginefire, tornado, hydro, headlights, trunk, dust.
 
 ## Instagram
-50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain. The 24 hour limit opens again from 06:17 UTC on Jan 3.
+50 Reels went live Jan 2, 2027 (everything up to wheeloff). Not posted yet: sway, seizure, sunglare, pulledover, schoolbus, rock, exit, bikedoor, garage, doglap, jumpstart, babycar, bearcar, deadlight, volcano, hitrun, jackfall, phonedrop, wrongfuel, hotbrakes, couch, horse, catengine, ballroad, dropoff, chestpain, mudslide, evsmoke, motodown, stroke, whitecane. The 24 hour limit opens again from 06:17 UTC on Jan 3.
 
 ## Fact sources
 - lightning: https://weather.gov/safety/lightning-cars
@@ -72,3 +72,8 @@ Already on YouTube in an older version, so Instagram only: blowout, deer, blacki
 - ballroad: https://static.nhtsa.gov/nhtsa/downloads/NTI/Responsible_Walk-Bike_Activities/ComboLessons/L3Handouts/L3.8012.pdf
 - dropoff: https://dmv.ri.gov/node/1266 , https://idrivesafely.com/driving-resources/how-to/wheels-go-off-road
 - chestpain: https://www.heart.org/en/news/2025/04/15/call-911-for-heart-attack-or-stroke-symptoms-or-just-drive-to-the-er , https://www.bannerhealth.com/healthcareblog/better-me/dont-drive-yourself-to-the-hospital-during-a-heart-attack
+- mudslide: https://www.cdc.gov/disasters/landslides.html , https://beready.utah.gov/?p=1907
+- evsmoke: https://www.nhtsa.gov/sites/nhtsa.gov/files/811577-interimguidehev-hv-batt_owner-v2.pdf , https://ev.aaa.com/articles/expert-qa-evs-and-fire-safe/
+- motodown: https://www.nsw.gov.au/driving-boating-and-transport/roads-safety-and-rules/motorcycles-and-scooters/first-aid , https://www.legion.org/riders/safety/222685/bystander
+- stroke: https://www.stroke.org/en/help-and-support/resource-library/fast-materials/fast-infographic , https://newsroom.heart.org/news/knowing-stroke-signs-can-save-a-life-when-every-minute-counts
+- whitecane: https://acb.org/whitecane , https://dmv.ri.gov/node/1351
