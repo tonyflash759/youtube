@@ -154,9 +154,9 @@ Unchanged unless the owner says so: the voices below, the old car, the exact end
 
 ## Voice (owner's decision, Dec 30, 2026)
 - Keep using an AI voice for every Short, including the headlights one. Do not use the owner's own recording.
-- **The owner picked two new voices to replace Blake: Alex and Edward.** Use one each night in each Short: Alex in the first, Edward in the second, then swap the order the next night so posting time doesn't favor one. The headlights Short uses Alex. Write the voice in the results log for each Short, and after about 6 Shorts each compare stay-to-watch and tell the owner.
-- Speko `audio_synthesize`: voice `Alex` or `Edward`, model `inworld-tts-2`, constraints {allowedProviders:{tts:['inworld']}}. About $0.022 per 1,000 characters. Every render sounds a little different, so make it once and keep the file. They speak about 25% slower than Blake: keep scripts tight and trim long pauses.
-- Voice log: headlights die (Jan 3, 2027, 8 am) = Alex; locked in a trunk (Jan 3, 7 pm) = Edward. Next night swap: Edward in the first, Alex in the second.
+- **Voice: Alex only for every new Short (owner's choice, Jan 2, 2027).** Edward is dropped; before that the two took turns.
+- Speko `audio_synthesize`: voice `Alex`, model `inworld-tts-2`, constraints {allowedProviders:{tts:['inworld']}}. About $0.022 per 1,000 characters. Every render sounds a little different, so make it once and keep the file. Alex speaks about 25% slower than Blake: keep scripts tight and trim long pauses.
+- Voice log: headlights die = Alex; locked in a trunk = Edward.
 - `studio/engine/trim.py` shortens long pauses after `align.py`, so these slower voices stay tight. Run it from the story folder.
 - `studio/engine/voice/check-words.py` checks any voice file's words offline (sherpa-onnx with the parakeet model from its GitHub releases).
 
@@ -216,7 +216,7 @@ Also: make the best moment big and the last line strong, leave one question open
 - `build.sh` then `sheet.sh` to look, `all2.sh` to render, `ytv.sh <name> <voice>` for the Subscribe version, `lim.sh <name>` if the sound peak is 0 or higher. Aim for -14 LUFS with peaks under -1.
 - Look at the whole contact sheet before posting. Labels must not cover the license plate or faces. Never darken his skin.
 - Posting: YouTube 2 a day, 8 am and 7 pm Central, scheduled. Instagram when finished.
-- Voices still swap between Alex and Edward.
+- Voice: Alex only.
 - Stories and fact sources: `studio/scripts/emergencies/`.
 
 ## Used topics
@@ -247,3 +247,8 @@ Same kind of 3D style as ours. Use the ideas, never copy the shots or the charac
 3. Change the picture mid-sentence, at least every 2 seconds.
 Also: it ends on the same picture it starts with, so it loops.
 Our gap, measured with a cut detector on 13 Reels: 6 to 9 cuts each, 3 to 8 holds longer than 2 s, longest hold 2.4 to 4.6 s (fast camera moves may not count as cuts). From now on, plan a shot list with sizes (huge, medium, tiny) and aim for no hold over 2 s. Check it before rendering the final.
+
+## Voice and skills (owner's choice, Jan 2, 2027)
+- Alex is the only voice for new Shorts. Videos already made with Edward stay as they are.
+- Use these skills on every new Short: yt-viral (topic, free public data only), yt-script (hook options), yt-package (YouTube title), yt-retention (read a recent Short's curve before writing).
+- Skill scores are hints. The gas pedal hook scored only 42 and is the best video. House rules and real view counts win.
