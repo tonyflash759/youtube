@@ -230,3 +230,11 @@ Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror ta
 - All 50 went out in under 3 hours. The first 10 had a median of 293 views, the last 21 had 159. Topic and age also differ, so this does not prove that bunching hurts. Spread Reels out and compare.
 - YouTube lifetime counts: earthquake (main guy style) 1,144 in about 9 hours; tornado 701 in under 3 hours; dust storm 1,003; hood 1,009; power line 961; smoke only 101 after about 16 hours.
 - Tornado did well on YouTube and badly on Instagram, so judge each platform separately.
+
+## Studio export, Dec 5, 2026 to Jan 1, 2027 (31,849 views, 15,896 engaged views, 10 subscribers)
+- Stayed to watch 46.6% for the channel. Best: gas pedal 70.8%, hood flew open 59.2%, jump-start 56.8%, train 54.3%. Earthquake (main guy) 52.7% on only 109 engaged views, so still early.
+- Smoke from the hood is the weakest new one: 17.7% stayed (only 22 engaged views), and its Reel was skipped more than usual too (50% against 42%). Suspect the opening.
+- 13 emergency Shorts: median 973 views, 47.5% stayed. The other 31: 485 views, 38.2% stayed.
+- Stayed to watch and views go together (correlation about 0.57 over 30 Shorts). A clue, not proof.
+- In the 5 Shorts with daily numbers, 98% or more of engaged views came in the first 3 days. Old Shorts do not keep earning, so steady posting matters.
+- About 1 subscriber for every 3,200 views.
