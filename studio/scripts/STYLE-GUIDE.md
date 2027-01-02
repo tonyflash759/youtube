@@ -239,3 +239,11 @@ Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror ta
 - In the 5 Shorts with daily numbers, 98% or more of engaged views came in the first 3 days. Old Shorts do not keep earning, so steady posting matters.
 - About 1 subscriber for every 3,200 views.
 - Retention curves (Windsor, through Dec 30): gas pedal dips at about 5 to 6 s (comment question) and in the last 1 to 2 s (Subscribe line), otherwise nearly flat. Sinking lost far more at 4 to 7 s (114% to 86%, same question) and again at about 16 to 20 s (63% to 45%), around the "check your glass tonight" part. Keep the danger going to the end; do not slow down for a homework tip.
+
+## Three picture rules (from a deskguy3d Reel the user sent, Jan 2, 2027: 764 likes, 2,236 saves, 556 shares)
+Same kind of 3D style as ours. Use the ideas, never copy the shots or the character.
+1. Start mid-action. Frame 0 already has the thing happening (a ball about to hit, not a still scene).
+2. Never put two shots of the same size back to back. A new angle alone does not feel like a cut: go from huge (an eye, a hand, a dial) to tiny (the car from far away).
+3. Change the picture mid-sentence, at least every 2 seconds.
+Also: it ends on the same picture it starts with, so it loops.
+Our gap, measured with a cut detector on 13 Reels: 6 to 9 cuts each, 3 to 8 holds longer than 2 s, longest hold 2.4 to 4.6 s (fast camera moves may not count as cuts). From now on, plan a shot list with sizes (huge, medium, tiny) and aim for no hold over 2 s. Check it before rendering the final.
