@@ -238,3 +238,4 @@ Torque vs horsepower, ABS braking, fuel door arrow, dash light colors, mirror ta
 - Stayed to watch and views go together (correlation about 0.57 over 30 Shorts). A clue, not proof.
 - In the 5 Shorts with daily numbers, 98% or more of engaged views came in the first 3 days. Old Shorts do not keep earning, so steady posting matters.
 - About 1 subscriber for every 3,200 views.
+- Retention curves (Windsor, through Dec 30): gas pedal dips at about 5 to 6 s (comment question) and in the last 1 to 2 s (Subscribe line), otherwise nearly flat. Sinking lost far more at 4 to 7 s (114% to 86%, same question) and again at about 16 to 20 s (63% to 45%), around the "check your glass tonight" part. Keep the danger going to the end; do not slow down for a homework tip.
